@@ -22,3 +22,34 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Maven
+target/
+
+# Eclipse
+.settings/
+.classpath
+.project
+.factorypath
+.apt_generated/
+
+# Intellij
+.idea/
+*.iml
+*.iws
+
+#vscode
+.vscode/
+
+# gnupg keyring
+/.gnupg
+
+#nodejs
+node_modules/
+node/
+
+#flattened POMs
+.flattened-pom.xml
+
+.DS_Store
+mockServiceWorker.js
