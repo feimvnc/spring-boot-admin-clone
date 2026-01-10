@@ -1,0 +1,1 @@
+de.codecentric:spring-boot-admin-dependencies:pom:3.5.7-SNAPSHOT

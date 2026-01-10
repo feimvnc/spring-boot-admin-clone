@@ -1,699 +1,666 @@
-[INFO] Scanning for projects...
-[INFO] ------------------------------------------------------------------------
-[INFO] Reactor Build Order:
-[INFO] 
-[INFO] Spring Boot Admin                                                  [pom]
-[INFO] Spring Boot Admin Dependencies                                     [pom]
-[INFO] Spring Boot Admin Build                                            [pom]
-[INFO] Spring Boot Admin Server                                           [jar]
-[INFO] Spring Boot Admin Server UI                                        [jar]
-[INFO] Spring Boot Admin Client                                           [jar]
-[INFO] Spring Boot Admin Docs                                             [pom]
-[INFO] Spring Boot Admin Server Cloud                                     [jar]
-[INFO] Spring Boot Admin Server Starter                                   [jar]
-[INFO] Spring Boot Admin Client Starter                                   [jar]
-[INFO] Spring Boot Admin Samples                                          [pom]
-[INFO] Spring Boot Admin Server custom UI                                 [jar]
-[INFO] Spring Boot Admin Sample Servlet                                   [jar]
-[INFO] Spring Boot Admin Sample Reactive                                  [jar]
-[INFO] Spring Boot Admin Sample War                                       [war]
-[INFO] Spring Boot Admin Sample Hazelcast                                 [jar]
-[INFO] Spring Boot Admin Sample Eureka                                    [jar]
-[INFO] Spring Boot Admin Sample Consul                                    [jar]
-[INFO] Spring Boot Admin Sample Zookeeper                                 [jar]
-[INFO] 
-[INFO] ------------------< de.codecentric:spring-boot-admin >------------------
-[INFO] Building Spring Boot Admin 3.5.7-SNAPSHOT                         [1/19]
-[INFO]   from pom.xml
-[INFO] --------------------------------[ pom ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/target
-[INFO] 
-[INFO] --- flatten:1.7.3:clean (flatten-clean) @ spring-boot-admin ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/.flattened-pom.xml
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin ---
-[INFO] Starting audit...
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Build Order:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Spring Boot Admin                                                  [pom]
+[[1;34mINFO[m] Spring Boot Admin Dependencies                                     [pom]
+[[1;34mINFO[m] Spring Boot Admin Build                                            [pom]
+[[1;34mINFO[m] Spring Boot Admin Server                                           [jar]
+[[1;34mINFO[m] Spring Boot Admin Server UI                                        [jar]
+[[1;34mINFO[m] Spring Boot Admin Client                                           [jar]
+[[1;34mINFO[m] Spring Boot Admin Docs                                             [pom]
+[[1;34mINFO[m] Spring Boot Admin Server Cloud                                     [jar]
+[[1;34mINFO[m] Spring Boot Admin Server Starter                                   [jar]
+[[1;34mINFO[m] Spring Boot Admin Client Starter                                   [jar]
+[[1;34mINFO[m] Spring Boot Admin Samples                                          [pom]
+[[1;34mINFO[m] Spring Boot Admin Server custom UI                                 [jar]
+[[1;34mINFO[m] Spring Boot Admin Sample Servlet                                   [jar]
+[[1;34mINFO[m] Spring Boot Admin Sample Reactive                                  [jar]
+[[1;34mINFO[m] Spring Boot Admin Sample War                                       [war]
+[[1;34mINFO[m] Spring Boot Admin Sample Hazelcast                                 [jar]
+[[1;34mINFO[m] Spring Boot Admin Sample Eureka                                    [jar]
+[[1;34mINFO[m] Spring Boot Admin Sample Consul                                    [jar]
+[[1;34mINFO[m] Spring Boot Admin Sample Zookeeper                                 [jar]
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------< [0;36mde.codecentric:spring-boot-admin[0;1m >------------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin 3.5.7-SNAPSHOT                         [1/19][m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:clean[m [1m(flatten-clean)[m @ [36mspring-boot-admin[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/.flattened-pom.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin ---
-[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin ---
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin:pom:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] -----------< de.codecentric:spring-boot-admin-dependencies >------------
-[INFO] Building Spring Boot Admin Dependencies 3.5.7-SNAPSHOT            [2/19]
-[INFO]   from spring-boot-admin-dependencies/pom.xml
-[INFO] --------------------------------[ pom ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-dependencies ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-dependencies/target
-[INFO] 
-[INFO] --- flatten:1.7.3:clean (flatten-clean) @ spring-boot-admin-dependencies ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-dependencies/.flattened-pom.xml
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-dependencies ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin[0;1m ---[m
+[[1;34mINFO[m] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin:pom:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------< [0;36mde.codecentric:spring-boot-admin-dependencies[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Dependencies 3.5.7-SNAPSHOT            [2/19][m
+[[1;34mINFO[m]   from spring-boot-admin-dependencies/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-dependencies[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-dependencies/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:clean[m [1m(flatten-clean)[m @ [36mspring-boot-admin-dependencies[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-dependencies/.flattened-pom.xml
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-dependencies[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-dependencies ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-dependencies ---
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-dependencies ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-dependencies:pom:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] ---------------< de.codecentric:spring-boot-admin-build >---------------
-[INFO] Building Spring Boot Admin Build 3.5.7-SNAPSHOT                   [3/19]
-[INFO]   from spring-boot-admin-build/pom.xml
-[INFO] --------------------------------[ pom ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-build ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-build/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-build ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-dependencies[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-dependencies[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-dependencies[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-dependencies:pom:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------< [0;36mde.codecentric:spring-boot-admin-build[0;1m >---------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Build 3.5.7-SNAPSHOT                   [3/19][m
+[[1;34mINFO[m]   from spring-boot-admin-build/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-build[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-build/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-build[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-build ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-build ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-build ---
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-build ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-build:pom:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --------------< de.codecentric:spring-boot-admin-server >---------------
-[INFO] Building Spring Boot Admin Server 3.5.7-SNAPSHOT                  [4/19]
-[INFO]   from spring-boot-admin-server/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-server ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-server ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-build[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-build[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-build[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-build[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-build:pom:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------< [0;36mde.codecentric:spring-boot-admin-server[0;1m >---------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Server 3.5.7-SNAPSHOT                  [4/19][m
+[[1;34mINFO[m]   from spring-boot-admin-server/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-server/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-server ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-server ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-server ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-server ---
-[INFO] Copying 3 resources from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-server ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-server:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-server ---
-[INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 150 source files with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[475,69] non-varargs call of varargs method with inexact argument type for last parameter;
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] Copying 3 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-server:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-server[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 150 source files with javac [debug parameters target 21] to target/classes
+[[1;33mWARNING[m] /workspace/project/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[475,69] non-varargs call of varargs method with inexact argument type for last parameter;
   cast to java.lang.Object for a varargs call
   cast to java.lang.Object[] for a non-varargs call and to suppress this warning
-[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java uses unchecked or unsafe operations.
-[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: Recompile with -Xlint:unchecked for details.
-[INFO] 
-[INFO] -------------< de.codecentric:spring-boot-admin-server-ui >-------------
-[INFO] Building Spring Boot Admin Server UI 3.5.7-SNAPSHOT               [5/19]
-[INFO]   from spring-boot-admin-server-ui/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-server-ui ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-server-ui ---
-[INFO] Starting audit...
+[[1;34mINFO[m] /workspace/project/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: /workspace/project/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java uses unchecked or unsafe operations.
+[[1;34mINFO[m] /workspace/project/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: Recompile with -Xlint:unchecked for details.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------< [0;36mde.codecentric:spring-boot-admin-server-ui[0;1m >-------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Server UI 3.5.7-SNAPSHOT               [5/19][m
+[[1;34mINFO[m]   from spring-boot-admin-server-ui/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-server-ui/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-server-ui ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-server-ui ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-server-ui ---
-[INFO] 
-[INFO] --- frontend:1.15.4:install-node-and-npm (install-node-and-npm) @ spring-boot-admin-server-ui ---
-[INFO] Node v22.12.0 is already installed.
-[INFO] 
-[INFO] --- frontend:1.15.4:npm (npm-install) @ spring-boot-admin-server-ui ---
-[INFO] Running 'npm ci --prefer-offline --no-progress --no-audit --silent' in /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
-[INFO] 
-[INFO] --- frontend:1.15.4:npm (npm-build) @ spring-boot-admin-server-ui ---
-[INFO] Running 'npm run build' in /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
-[INFO] 
-[INFO] > build
-[INFO] > vite build --emptyOutDir --sourcemap
-[INFO] 
-[INFO] vite v7.3.0 building client environment for production...
-[INFO] <script src="sba-settings.js"> in "/index.html" can't be bundled without type="module" attribute
-[INFO] transforming...
-[INFO] ✓ 3160 modules transformed.
-[INFO] rendering chunks...
-[INFO] computing gzip size...
-[INFO] [vite-plugin-static-copy] Copied 2 items.
-[INFO] ../../../target/dist/login.html                          1.99 kB │ gzip:   1.02 kB
-[INFO] ../../../target/dist/index.html                          2.08 kB │ gzip:   0.97 kB
-[INFO] ../../../target/dist/assets/index-DMWFqugC.css           5.74 kB │ gzip:   0.90 kB
-[INFO] ../../../target/dist/assets/login-BMeRwJf6.css         594.85 kB │ gzip:  49.22 kB
-[INFO] ../../../target/dist/assets/sba-Bd0B4ogX.css           636.21 kB │ gzip:  57.12 kB
-[INFO] ../../../target/dist/assets/login-Tq6XD8lh.js            2.30 kB │ gzip:   1.16 kB │ map:     6.52 kB
-[INFO] ../../../target/dist/assets/eventsource-BM9dL3IR.js     12.49 kB │ gzip:   4.93 kB │ map:    55.52 kB
-[INFO] ../../../target/dist/assets/index-YshlXPiJ.js          491.54 kB │ gzip: 143.64 kB │ map: 2,481.48 kB
-[INFO] ../../../target/dist/assets/sba-aJeeHHpI.js          2,646.99 kB │ gzip: 731.76 kB │ map: 8,435.73 kB
-[INFO] 
-[INFO] (!) Some chunks are larger than 500 kB after minification. Consider:
-[INFO] - Using dynamic import() to code-split the application
-[INFO] - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
-[INFO] - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-[INFO] ✓ built in 5.22s
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-server-ui ---
-[INFO] Copying 1 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-server-ui ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-server-ui:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- resources:3.4.0:copy-resources (copy-resources) @ spring-boot-admin-server-ui ---
-[INFO] Copying 20 resources from target/dist to target/classes/META-INF/spring-boot-admin-server-ui
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-server-ui ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 19 source files with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] --------------< de.codecentric:spring-boot-admin-client >---------------
-[INFO] Building Spring Boot Admin Client 3.5.7-SNAPSHOT                  [6/19]
-[INFO]   from spring-boot-admin-client/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-client ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-client ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mfrontend:1.15.4:install-node-and-npm[m [1m(install-node-and-npm)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Node v22.12.0 is already installed.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mfrontend:1.15.4:npm[m [1m(npm-install)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Running 'npm ci --prefer-offline --no-progress --no-audit --silent' in /workspace/project/spring-boot-admin-clone/spring-boot-admin-server-ui
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mfrontend:1.15.4:npm[m [1m(npm-build)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Running 'npm run build' in /workspace/project/spring-boot-admin-clone/spring-boot-admin-server-ui
+[[1;34mINFO[m] 
+[[1;34mINFO[m] > build
+[[1;34mINFO[m] > vite build --emptyOutDir --sourcemap
+[[1;34mINFO[m] 
+[[1;34mINFO[m] vite v7.3.0 building client environment for production...
+[[1;34mINFO[m] <script src="sba-settings.js"> in "/index.html" can't be bundled without type="module" attribute
+[[1;34mINFO[m] transforming...
+[[1;34mINFO[m] ✓ 3160 modules transformed.
+[[1;34mINFO[m] rendering chunks...
+[[1;34mINFO[m] computing gzip size...
+[[1;34mINFO[m] [vite-plugin-static-copy] Copied 2 items.
+[[1;34mINFO[m] ../../../target/dist/login.html                          1.99 kB │ gzip:   1.02 kB
+[[1;34mINFO[m] ../../../target/dist/index.html                          2.08 kB │ gzip:   0.97 kB
+[[1;34mINFO[m] ../../../target/dist/assets/index-DMWFqugC.css           5.74 kB │ gzip:   0.90 kB
+[[1;34mINFO[m] ../../../target/dist/assets/login-BMeRwJf6.css         594.85 kB │ gzip:  49.22 kB
+[[1;34mINFO[m] ../../../target/dist/assets/sba-Bd0B4ogX.css           636.21 kB │ gzip:  57.12 kB
+[[1;34mINFO[m] ../../../target/dist/assets/login-Tq6XD8lh.js            2.30 kB │ gzip:   1.16 kB │ map:     6.52 kB
+[[1;34mINFO[m] ../../../target/dist/assets/eventsource-BM9dL3IR.js     12.49 kB │ gzip:   4.93 kB │ map:    55.52 kB
+[[1;34mINFO[m] ../../../target/dist/assets/index-YshlXPiJ.js          491.54 kB │ gzip: 143.64 kB │ map: 2,481.48 kB
+[[1;34mINFO[m] ../../../target/dist/assets/sba-aJeeHHpI.js          2,646.99 kB │ gzip: 731.76 kB │ map: 8,435.73 kB
+[[1;34mINFO[m] 
+[[1;34mINFO[m] (!) Some chunks are larger than 500 kB after minification. Consider:
+[[1;34mINFO[m] - Using dynamic import() to code-split the application
+[[1;34mINFO[m] - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+[[1;34mINFO[m] - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[[1;34mINFO[m] ✓ built in 6.88s
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-server-ui:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:copy-resources[m [1m(copy-resources)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Copying 20 resources from target/dist to target/classes/META-INF/spring-boot-admin-server-ui
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-server-ui[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 19 source files with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------< [0;36mde.codecentric:spring-boot-admin-client[0;1m >---------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Client 3.5.7-SNAPSHOT                  [6/19][m
+[[1;34mINFO[m]   from spring-boot-admin-client/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-client/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-client ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-client ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-client ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-client ---
-[INFO] Copying 2 resources from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-client ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-client:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-client ---
-[INFO] Recompiling the module because of changed source code.
-[INFO] Compiling 29 source files with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java: /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java uses or overrides a deprecated API.
-[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java: Recompile with -Xlint:deprecation for details.
-[INFO] 
-[INFO] ---------------< de.codecentric:spring-boot-admin-docs >----------------
-[INFO] Building Spring Boot Admin Docs 3.5.7-SNAPSHOT                    [7/19]
-[INFO]   from spring-boot-admin-docs/pom.xml
-[INFO] --------------------------------[ pom ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-docs ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-docs/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-docs ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] Copying 2 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-client:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-client[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 29 source files with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] /workspace/project/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java: /workspace/project/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java uses or overrides a deprecated API.
+[[1;34mINFO[m] /workspace/project/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java: Recompile with -Xlint:deprecation for details.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------< [0;36mde.codecentric:spring-boot-admin-docs[0;1m >----------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Docs 3.5.7-SNAPSHOT                    [7/19][m
+[[1;34mINFO[m]   from spring-boot-admin-docs/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-docs[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-docs/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-docs[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-docs ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-docs ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-docs ---
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-docs ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-docs:pom:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] -----------< de.codecentric:spring-boot-admin-server-cloud >------------
-[INFO] Building Spring Boot Admin Server Cloud 3.5.7-SNAPSHOT            [8/19]
-[INFO]   from spring-boot-admin-server-cloud/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-server-cloud ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-cloud/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-server-cloud ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-docs[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-docs[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-docs[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-docs[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-docs:pom:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------< [0;36mde.codecentric:spring-boot-admin-server-cloud[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Server Cloud 3.5.7-SNAPSHOT            [8/19][m
+[[1;34mINFO[m]   from spring-boot-admin-server-cloud/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-server-cloud/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-server-cloud ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-server-cloud ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-server-cloud ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-server-cloud ---
-[INFO] Copying 2 resources from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-server-cloud ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-server-cloud:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-server-cloud ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 8 source files with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] ----------< de.codecentric:spring-boot-admin-starter-server >-----------
-[INFO] Building Spring Boot Admin Server Starter 3.5.7-SNAPSHOT          [9/19]
-[INFO]   from spring-boot-admin-starter-server/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-starter-server ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-starter-server/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-starter-server ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] Copying 2 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-server-cloud:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-server-cloud[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 8 source files with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------< [0;36mde.codecentric:spring-boot-admin-starter-server[0;1m >-----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Server Starter 3.5.7-SNAPSHOT          [9/19][m
+[[1;34mINFO[m]   from spring-boot-admin-starter-server/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-starter-server/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-starter-server ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-starter-server ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-starter-server ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-starter-server ---
-[INFO] skip non existing resourceDirectory /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-starter-server/src/main/resources
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-starter-server ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-starter-server:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-starter-server ---
-[INFO] No sources to compile
-[INFO] 
-[INFO] ----------< de.codecentric:spring-boot-admin-starter-client >-----------
-[INFO] Building Spring Boot Admin Client Starter 3.5.7-SNAPSHOT         [10/19]
-[INFO]   from spring-boot-admin-starter-client/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-starter-client ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-starter-client/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-starter-client ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /workspace/project/spring-boot-admin-clone/spring-boot-admin-starter-server/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-starter-server:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-starter-server[0;1m ---[m
+[[1;34mINFO[m] No sources to compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------< [0;36mde.codecentric:spring-boot-admin-starter-client[0;1m >-----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Client Starter 3.5.7-SNAPSHOT         [10/19][m
+[[1;34mINFO[m]   from spring-boot-admin-starter-client/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-starter-client/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-starter-client ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-starter-client ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-starter-client ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-starter-client ---
-[INFO] skip non existing resourceDirectory /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-starter-client/src/main/resources
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-starter-client ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-starter-client:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-starter-client ---
-[INFO] No sources to compile
-[INFO] 
-[INFO] --------------< de.codecentric:spring-boot-admin-samples >--------------
-[INFO] Building Spring Boot Admin Samples 3.5.7-SNAPSHOT                [11/19]
-[INFO]   from spring-boot-admin-samples/pom.xml
-[INFO] --------------------------------[ pom ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-samples ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-samples ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /workspace/project/spring-boot-admin-clone/spring-boot-admin-starter-client/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-starter-client:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-starter-client[0;1m ---[m
+[[1;34mINFO[m] No sources to compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------< [0;36mde.codecentric:spring-boot-admin-samples[0;1m >--------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Samples 3.5.7-SNAPSHOT                [11/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ pom ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-samples[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-samples[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-samples ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-samples ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-samples ---
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-samples ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-samples:pom:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] ---------< de.codecentric:spring-boot-admin-sample-custom-ui >----------
-[INFO] Building Spring Boot Admin Server custom UI 3.5.7-SNAPSHOT       [12/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-custom-ui ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-custom-ui ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-samples[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-samples[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-samples[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-samples[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-samples:pom:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------< [0;36mde.codecentric:spring-boot-admin-sample-custom-ui[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Server custom UI 3.5.7-SNAPSHOT       [12/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-custom-ui ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-custom-ui ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-custom-ui ---
-[INFO] 
-[INFO] --- frontend:1.15.4:install-node-and-npm (install-node-and-npm) @ spring-boot-admin-sample-custom-ui ---
-[INFO] Node v22.12.0 is already installed.
-[INFO] 
-[INFO] --- frontend:1.15.4:npm (npm-install) @ spring-boot-admin-sample-custom-ui ---
-[INFO] Running 'npm ci --prefer-offline --no-progress --no-audit --silent' in /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui
-[INFO] 
-[INFO] --- frontend:1.15.4:npm (npm-build) @ spring-boot-admin-sample-custom-ui ---
-[INFO] Running 'npm run build' in /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui
-[INFO] 
-[INFO] > spring-boot-admin-sample-custom-ui@0.0.0 build
-[INFO] > vite build
-[INFO] 
-[INFO] vite v7.3.0 building client environment for production...
-[INFO] transforming...
-[INFO] ✓ 9 modules transformed.
-[INFO] rendering chunks...
-[INFO] computing gzip size...
-[INFO] target/dist/spring-boot-admin-sample-custom-ui.css  0.21 kB │ gzip: 0.15 kB
-[INFO] target/dist/custom-ui.js                            8.64 kB │ gzip: 2.54 kB │ map: 12.45 kB
-[INFO] [vite-plugin-static-copy] Copied 1 items.
-[INFO] ✓ built in 69ms
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-custom-ui ---
-[INFO] skip non existing resourceDirectory /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/src/main/resources
-[INFO] skip non existing resourceDirectory /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/src/main/resources
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-custom-ui ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-custom-ui:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- resources:3.4.0:copy-resources (copy-resources) @ spring-boot-admin-sample-custom-ui ---
-[INFO] Copying 4 resources from target/dist to target/classes/META-INF/spring-boot-admin-server-ui/extensions/custom
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-custom-ui ---
-[INFO] No sources to compile
-[INFO] 
-[INFO] ----------< de.codecentric:spring-boot-admin-sample-servlet >-----------
-[INFO] Building Spring Boot Admin Sample Servlet 3.5.7-SNAPSHOT         [13/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-servlet/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-servlet ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-servlet/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-servlet ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mfrontend:1.15.4:install-node-and-npm[m [1m(install-node-and-npm)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] Node v22.12.0 is already installed.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mfrontend:1.15.4:npm[m [1m(npm-install)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] Running 'npm ci --prefer-offline --no-progress --no-audit --silent' in /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mfrontend:1.15.4:npm[m [1m(npm-build)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] Running 'npm run build' in /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui
+[[1;34mINFO[m] 
+[[1;34mINFO[m] > spring-boot-admin-sample-custom-ui@0.0.0 build
+[[1;34mINFO[m] > vite build
+[[1;34mINFO[m] 
+[[1;34mINFO[m] vite v7.3.0 building client environment for production...
+[[1;34mINFO[m] transforming...
+[[1;34mINFO[m] ✓ 9 modules transformed.
+[[1;34mINFO[m] rendering chunks...
+[[1;34mINFO[m] computing gzip size...
+[[1;34mINFO[m] target/dist/spring-boot-admin-sample-custom-ui.css  0.21 kB │ gzip: 0.15 kB
+[[1;34mINFO[m] target/dist/custom-ui.js                            8.64 kB │ gzip: 2.54 kB │ map: 12.45 kB
+[[1;34mINFO[m] [vite-plugin-static-copy] Copied 1 items.
+[[1;34mINFO[m] ✓ built in 94ms
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/src/main/resources
+[[1;34mINFO[m] skip non existing resourceDirectory /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-custom-ui/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-custom-ui:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:copy-resources[m [1m(copy-resources)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] Copying 4 resources from target/dist to target/classes/META-INF/spring-boot-admin-server-ui/extensions/custom
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-custom-ui[0;1m ---[m
+[[1;34mINFO[m] No sources to compile
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------< [0;36mde.codecentric:spring-boot-admin-sample-servlet[0;1m >-----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Sample Servlet 3.5.7-SNAPSHOT         [13/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-servlet/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-servlet/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-servlet ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-servlet ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-servlet ---
-[INFO] 
-[INFO] --- cyclonedx:2.9.1:makeAggregateBom (default) @ spring-boot-admin-sample-servlet ---
-[INFO] CycloneDX: Resolving Dependencies
-[INFO] CycloneDX: Creating BOM version 1.6 with 115 component(s)
-[INFO] CycloneDX: Writing and validating BOM (JSON): /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-servlet/target/classes/bom.json
-[WARNING] Unknown keyword meta:enum - you should define your own Meta Schema. If the keyword is irrelevant for validation, just use a NonValidationKeyword or if it should generate annotations AnnotationKeyword
-[WARNING] Unknown keyword deprecated - you should define your own Meta Schema. If the keyword is irrelevant for validation, just use a NonValidationKeyword or if it should generate annotations AnnotationKeyword
-[INFO] 
-[INFO] --- spring-boot:3.5.9:build-info (default) @ spring-boot-admin-sample-servlet ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-servlet ---
-[INFO] Copying 5 resources from src/main/resources to target/classes
-[INFO] Copying 0 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-servlet ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-servlet:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-servlet ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 7 source files with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] ----------< de.codecentric:spring-boot-admin-sample-reactive >----------
-[INFO] Building Spring Boot Admin Sample Reactive 3.5.7-SNAPSHOT        [14/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-reactive/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-reactive ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-reactive/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-reactive ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcyclonedx:2.9.1:makeAggregateBom[m [1m(default)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] CycloneDX: Resolving Dependencies
+[[1;34mINFO[m] CycloneDX: Creating BOM version 1.6 with 115 component(s)
+[[1;34mINFO[m] CycloneDX: Writing and validating BOM (JSON): /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-servlet/target/classes/bom.json
+[[1;33mWARNING[m] Unknown keyword meta:enum - you should define your own Meta Schema. If the keyword is irrelevant for validation, just use a NonValidationKeyword or if it should generate annotations AnnotationKeyword
+[[1;33mWARNING[m] Unknown keyword deprecated - you should define your own Meta Schema. If the keyword is irrelevant for validation, just use a NonValidationKeyword or if it should generate annotations AnnotationKeyword
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.9:build-info[m [1m(default)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] Copying 5 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-servlet:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-servlet[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 7 source files with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------< [0;36mde.codecentric:spring-boot-admin-sample-reactive[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Sample Reactive 3.5.7-SNAPSHOT        [14/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-reactive/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-reactive/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-reactive ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-reactive ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-reactive ---
-[INFO] 
-[INFO] --- spring-boot:3.5.9:build-info (default) @ spring-boot-admin-sample-reactive ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-reactive ---
-[INFO] Copying 4 resources from src/main/resources to target/classes
-[INFO] Copying 0 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-reactive ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-reactive:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-reactive ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 1 source file with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] ------------< de.codecentric:spring-boot-admin-sample-war >-------------
-[INFO] Building Spring Boot Admin Sample War 3.5.7-SNAPSHOT             [15/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-war/pom.xml
-[INFO] --------------------------------[ war ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-war ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-war/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-war ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.9:build-info[m [1m(default)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] Copying 4 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-reactive:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-reactive[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------< [0;36mde.codecentric:spring-boot-admin-sample-war[0;1m >-------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Sample War 3.5.7-SNAPSHOT             [15/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-war/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ war ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-war/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-war ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-war ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-war ---
-[INFO] 
-[INFO] --- spring-boot:3.5.9:build-info (default) @ spring-boot-admin-sample-war ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-war ---
-[INFO] Copying 4 resources from src/main/resources to target/classes
-[INFO] Copying 0 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-war ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-war:war:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-war ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 1 source file with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] ---------< de.codecentric:spring-boot-admin-sample-hazelcast >----------
-[INFO] Building Spring Boot Admin Sample Hazelcast 3.5.7-SNAPSHOT       [16/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-hazelcast/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-hazelcast ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-hazelcast/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-hazelcast ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.9:build-info[m [1m(default)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] Copying 4 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-war:war:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-war[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------< [0;36mde.codecentric:spring-boot-admin-sample-hazelcast[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Sample Hazelcast 3.5.7-SNAPSHOT       [16/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-hazelcast/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-hazelcast/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-hazelcast ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-hazelcast ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-hazelcast ---
-[INFO] 
-[INFO] --- spring-boot:3.5.9:build-info (default) @ spring-boot-admin-sample-hazelcast ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-hazelcast ---
-[INFO] Copying 4 resources from src/main/resources to target/classes
-[INFO] Copying 0 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-hazelcast ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-hazelcast:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-hazelcast ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 1 source file with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] -----------< de.codecentric:spring-boot-admin-sample-eureka >-----------
-[INFO] Building Spring Boot Admin Sample Eureka 3.5.7-SNAPSHOT          [17/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-eureka/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-eureka ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-eureka/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-eureka ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.9:build-info[m [1m(default)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] Copying 4 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-hazelcast:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-hazelcast[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------< [0;36mde.codecentric:spring-boot-admin-sample-eureka[0;1m >-----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Sample Eureka 3.5.7-SNAPSHOT          [17/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-eureka/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-eureka/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-eureka ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-eureka ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-eureka ---
-[INFO] 
-[INFO] --- spring-boot:3.5.9:build-info (default) @ spring-boot-admin-sample-eureka ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-eureka ---
-[INFO] Copying 4 resources from src/main/resources to target/classes
-[INFO] Copying 0 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-eureka ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-eureka:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-eureka ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 1 source file with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] -----------< de.codecentric:spring-boot-admin-sample-consul >-----------
-[INFO] Building Spring Boot Admin Sample Consul 3.5.7-SNAPSHOT          [18/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-consul/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-consul ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-consul/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-consul ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.9:build-info[m [1m(default)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] Copying 4 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-eureka:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-eureka[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------< [0;36mde.codecentric:spring-boot-admin-sample-consul[0;1m >-----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Sample Consul 3.5.7-SNAPSHOT          [18/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-consul/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-consul/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-consul ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-consul ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-consul ---
-[INFO] 
-[INFO] --- spring-boot:3.5.9:build-info (default) @ spring-boot-admin-sample-consul ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-consul ---
-[INFO] Copying 4 resources from src/main/resources to target/classes
-[INFO] Copying 0 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-consul ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-consul:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-consul ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 1 source file with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] 
-[INFO] ---------< de.codecentric:spring-boot-admin-sample-zookeeper >----------
-[INFO] Building Spring Boot Admin Sample Zookeeper 3.5.7-SNAPSHOT       [19/19]
-[INFO]   from spring-boot-admin-samples/spring-boot-admin-sample-zookeeper/pom.xml
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-sample-zookeeper ---
-[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-zookeeper/target
-[INFO] 
-[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-sample-zookeeper ---
-[INFO] Starting audit...
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.9:build-info[m [1m(default)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] Copying 4 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-consul:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-consul[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------< [0;36mde.codecentric:spring-boot-admin-sample-zookeeper[0;1m >----------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot Admin Sample Zookeeper 3.5.7-SNAPSHOT       [19/19][m
+[[1;34mINFO[m]   from spring-boot-admin-samples/spring-boot-admin-sample-zookeeper/pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.5.0:clean[m [1m(default-clean)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] Deleting /workspace/project/spring-boot-admin-clone/spring-boot-admin-samples/spring-boot-admin-sample-zookeeper/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcheckstyle:3.6.0:check[m [1m(checkstyle-validation)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] Starting audit...
 Audit done.
-[INFO] You have 0 Checkstyle violations.
-[INFO] 
-[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-sample-zookeeper ---
-[INFO] 
-[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-sample-zookeeper ---
-[INFO] 
-[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-sample-zookeeper ---
-[INFO] 
-[INFO] --- spring-boot:3.5.9:build-info (default) @ spring-boot-admin-sample-zookeeper ---
-[INFO] 
-[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-sample-zookeeper ---
-[INFO] Copying 1 resource from src/main/resources to target/classes
-[INFO] Copying 0 resource from src/main/resources to target/classes
-[INFO] 
-[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-sample-zookeeper ---
-[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-zookeeper:jar:3.5.7-SNAPSHOT...
-[INFO] 
-[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-sample-zookeeper ---
-[INFO] Recompiling the module because of changed dependency.
-[INFO] Compiling 1 source file with javac [debug parameters target 21] to target/classes
-[WARNING] location of system modules is not set in conjunction with -source 21
-  not setting the location of system modules may lead to class files that cannot run on JDK 21
-    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
-[INFO] ------------------------------------------------------------------------
-[INFO] Reactor Summary for Spring Boot Admin 3.5.7-SNAPSHOT:
-[INFO] 
-[INFO] Spring Boot Admin .................................. SUCCESS [  0.606 s]
-[INFO] Spring Boot Admin Dependencies ..................... SUCCESS [  0.034 s]
-[INFO] Spring Boot Admin Build ............................ SUCCESS [  0.066 s]
-[INFO] Spring Boot Admin Server ........................... SUCCESS [  3.576 s]
-[INFO] Spring Boot Admin Server UI ........................ SUCCESS [ 11.853 s]
-[INFO] Spring Boot Admin Client ........................... SUCCESS [  0.498 s]
-[INFO] Spring Boot Admin Docs ............................. SUCCESS [  0.032 s]
-[INFO] Spring Boot Admin Server Cloud ..................... SUCCESS [  0.460 s]
-[INFO] Spring Boot Admin Server Starter ................... SUCCESS [  0.038 s]
-[INFO] Spring Boot Admin Client Starter ................... SUCCESS [  0.031 s]
-[INFO] Spring Boot Admin Samples .......................... SUCCESS [  0.030 s]
-[INFO] Spring Boot Admin Server custom UI ................. SUCCESS [  1.467 s]
-[INFO] Spring Boot Admin Sample Servlet ................... SUCCESS [  1.122 s]
-[INFO] Spring Boot Admin Sample Reactive .................. SUCCESS [  0.147 s]
-[INFO] Spring Boot Admin Sample War ....................... SUCCESS [  0.144 s]
-[INFO] Spring Boot Admin Sample Hazelcast ................. SUCCESS [  0.156 s]
-[INFO] Spring Boot Admin Sample Eureka .................... SUCCESS [  0.178 s]
-[INFO] Spring Boot Admin Sample Consul .................... SUCCESS [  0.181 s]
-[INFO] Spring Boot Admin Sample Zookeeper ................. SUCCESS [  0.182 s]
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  20.954 s
-[INFO] Finished at: 2026-01-10T09:59:13-08:00
-[INFO] ------------------------------------------------------------------------
+[[1;34mINFO[m] You have 0 Checkstyle violations.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32menforcer:3.6.2:enforce[m [1m(enforce-maven)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-javaformat:0.0.47:validate[m [1m(default)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mbuild-helper:3.6.1:regex-property[m [1m(generate-automatic-module-name)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.5.9:build-info[m [1m(default)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.4.0:resources[m [1m(default-resources)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mflatten:1.7.3:flatten[m [1m(flatten)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] Generating flattened POM of project de.codecentric:spring-boot-admin-sample-zookeeper:jar:3.5.7-SNAPSHOT...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-admin-sample-zookeeper[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged dependency[m.
+[[1;34mINFO[m] Compiling 1 source file with javac [debug parameters target 21] to target/classes
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1mReactor Summary for Spring Boot Admin 3.5.7-SNAPSHOT:[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Spring Boot Admin .................................. [1;32mSUCCESS[m [  0.649 s]
+[[1;34mINFO[m] Spring Boot Admin Dependencies ..................... [1;32mSUCCESS[m [  0.031 s]
+[[1;34mINFO[m] Spring Boot Admin Build ............................ [1;32mSUCCESS[m [  0.072 s]
+[[1;34mINFO[m] Spring Boot Admin Server ........................... [1;32mSUCCESS[m [  3.674 s]
+[[1;34mINFO[m] Spring Boot Admin Server UI ........................ [1;32mSUCCESS[m [ 12.315 s]
+[[1;34mINFO[m] Spring Boot Admin Client ........................... [1;32mSUCCESS[m [  0.439 s]
+[[1;34mINFO[m] Spring Boot Admin Docs ............................. [1;32mSUCCESS[m [  0.036 s]
+[[1;34mINFO[m] Spring Boot Admin Server Cloud ..................... [1;32mSUCCESS[m [  0.339 s]
+[[1;34mINFO[m] Spring Boot Admin Server Starter ................... [1;32mSUCCESS[m [  0.038 s]
+[[1;34mINFO[m] Spring Boot Admin Client Starter ................... [1;32mSUCCESS[m [  0.030 s]
+[[1;34mINFO[m] Spring Boot Admin Samples .......................... [1;32mSUCCESS[m [  0.027 s]
+[[1;34mINFO[m] Spring Boot Admin Server custom UI ................. [1;32mSUCCESS[m [  0.849 s]
+[[1;34mINFO[m] Spring Boot Admin Sample Servlet ................... [1;32mSUCCESS[m [  1.441 s]
+[[1;34mINFO[m] Spring Boot Admin Sample Reactive .................. [1;32mSUCCESS[m [  0.130 s]
+[[1;34mINFO[m] Spring Boot Admin Sample War ....................... [1;32mSUCCESS[m [  0.130 s]
+[[1;34mINFO[m] Spring Boot Admin Sample Hazelcast ................. [1;32mSUCCESS[m [  0.143 s]
+[[1;34mINFO[m] Spring Boot Admin Sample Eureka .................... [1;32mSUCCESS[m [  0.138 s]
+[[1;34mINFO[m] Spring Boot Admin Sample Consul .................... [1;32mSUCCESS[m [  0.159 s]
+[[1;34mINFO[m] Spring Boot Admin Sample Zookeeper ................. [1;32mSUCCESS[m [  0.148 s]
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  20.991 s
+[[1;34mINFO[m] Finished at: 2026-01-10T20:40:31Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

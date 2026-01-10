@@ -50,6 +50,9 @@
         <spring-boot.version>3.5.9</spring-boot.version>
         <spring-cloud.version>2025.0.0</spring-cloud.version>
 
+        <!-- Security: Override Spring Boot managed versions for security patches -->
+        <snakeyaml.version>2.5</snakeyaml.version>
+
         <jolokia-support-spring.version>2.4.2</jolokia-support-spring.version>
 
         <checkstyle.version>12.3.1</checkstyle.version>

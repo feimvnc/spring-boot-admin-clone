@@ -2,7 +2,7 @@
 *.class
 
 # Log file
-*.log
+# *.log
 
 # BlueJ files
 *.ctxt
@@ -15,7 +15,7 @@
 *.war
 *.nar
 *.ear
-*.zip
+# *.zip
 *.tar.gz
 *.rar
 
@@ -53,3 +53,7 @@ node/
 
 .DS_Store
 mockServiceWorker.js
+
+# gradle 
+.gradle/
+gradle*
