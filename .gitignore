@@ -53,3 +53,7 @@ node/
 
 .DS_Store
 mockServiceWorker.js
+
+# gradle 
+.gradle/
+gradle*
