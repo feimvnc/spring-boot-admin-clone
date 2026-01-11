@@ -16,7 +16,7 @@
 
 package de.codecentric.boot.admin.server.utils.jackson;
 
-import com.fasterxml.jackson.databind.module.SimpleModule;
+import tools.jackson.databind.module.SimpleModule;
 
 import de.codecentric.boot.admin.server.domain.events.InstanceDeregisteredEvent;
 import de.codecentric.boot.admin.server.domain.events.InstanceEndpointsDetectedEvent;
@@ -56,7 +56,7 @@ public class AdminServerModule extends SimpleModule {
 		super(AdminServerModule.class.getName());
 
 		addDeserializer(Registration.class, new RegistrationDeserializer());
-		setSerializerModifier(new RegistrationBeanSerializerModifier(new SanitizingMapSerializer(metadataKeyPatterns)));
+		setSerializerModifier(new RegistrationValueSerializerModifier(new SanitizingMapSerializer(metadataKeyPatterns)));
 
 		setMixInAnnotation(InstanceDeregisteredEvent.class, InstanceDeregisteredEventMixin.class);
 		setMixInAnnotation(InstanceEndpointsDetectedEvent.class, InstanceEndpointsDetectedEventMixin.class);

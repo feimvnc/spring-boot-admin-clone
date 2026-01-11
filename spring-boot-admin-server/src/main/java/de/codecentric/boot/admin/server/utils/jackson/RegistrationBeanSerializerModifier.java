@@ -18,21 +18,21 @@ package de.codecentric.boot.admin.server.utils.jackson;
 
 import java.util.List;
 
-import com.fasterxml.jackson.databind.BeanDescription;
-import com.fasterxml.jackson.databind.JsonSerializer;
-import com.fasterxml.jackson.databind.SerializationConfig;
-import com.fasterxml.jackson.databind.ser.BeanPropertyWriter;
-import com.fasterxml.jackson.databind.ser.BeanSerializerModifier;
+import tools.jackson.databind.BeanDescription;
+import tools.jackson.databind.ValueSerializer;
+import tools.jackson.databind.SerializationConfig;
+import tools.jackson.databind.ser.BeanPropertyWriter;
+import tools.jackson.databind.ser.ValueSerializerModifier;
 
 import de.codecentric.boot.admin.server.domain.values.Registration;
 
-public class RegistrationBeanSerializerModifier extends BeanSerializerModifier {
+public class RegistrationValueSerializerModifier extends ValueSerializerModifier {
 
-	private final JsonSerializer<Object> metadataSerializer;
+	private final ValueSerializer<Object> metadataSerializer;
 
 	@SuppressWarnings("unchecked")
-	public RegistrationBeanSerializerModifier(SanitizingMapSerializer metadataSerializer) {
-		this.metadataSerializer = (JsonSerializer<Object>) (JsonSerializer) metadataSerializer;
+	public RegistrationValueSerializerModifier(SanitizingMapSerializer metadataSerializer) {
+		this.metadataSerializer = (ValueSerializer<Object>) (ValueSerializer) metadataSerializer;
 	}
 
 	@Override
