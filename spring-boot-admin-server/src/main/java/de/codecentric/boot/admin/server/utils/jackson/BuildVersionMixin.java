@@ -16,8 +16,8 @@
 
 package de.codecentric.boot.admin.server.utils.jackson;
 
-import com.fasterxml.jackson.annotation.JsonCreator;
-import com.fasterxml.jackson.annotation.JsonValue;
+import tools.jackson.annotation.JsonCreator;
+import tools.jackson.annotation.JsonValue;
 
 import de.codecentric.boot.admin.server.domain.values.BuildVersion;
 

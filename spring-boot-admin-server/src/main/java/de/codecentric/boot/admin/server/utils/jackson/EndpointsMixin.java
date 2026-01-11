@@ -18,7 +18,7 @@ package de.codecentric.boot.admin.server.utils.jackson;
 
 import java.util.Collection;
 
-import com.fasterxml.jackson.annotation.JsonCreator;
+import tools.jackson.annotation.JsonCreator;
 import org.springframework.lang.Nullable;
 
 import de.codecentric.boot.admin.server.domain.values.Endpoint;
