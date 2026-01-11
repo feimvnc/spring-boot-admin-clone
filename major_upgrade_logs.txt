@@ -1,7 +1,140 @@
-## Encountered error of "You've hit your limit" when using CC CLI.
+## Encountered error when using CC CLI.
+You've hit your limit · resets 7pm (America/Los_Angeles)
+
+
+## 3rd run 
 
 claude -p --dangerously-skip-permissions --model claude-sonnet-4-5-20250929 --system-prompt-file "/Users/u802324/Documents/repo/SPRING_BOOT_4.0_MAJOR_UPGRADE.md" "This is a fresh new task and ignore any previous context, use release guide at /Users/u802324/Documents/repo/Spring-boot-4.0-Release-Notes.md to upgrade Spring Boot version from 3.5.9 and 4.0 for java project in /Users/u802324/Documents/repo/spring-boot-admin-clone, refactor the source code if necessary until code build is successful, upgrade all submodules in the projects, do not ask any questions or approvals, do not run any git commit nor git push commands"
-
 You've hit your limit · resets 7pm (America/Los_Angeles)
 
 (base) u802324@u802324s-MacBook-Pro spring-boot-admin-clone % 
+
+
+## 4th run 
+
+(base) u802324@u802324s-MacBook-Pro spring-boot-admin-clone % claude -p --dangerously-skip-permissions --model claude-sonnet-4-5-20250929 --system-prompt-file "/Users/u802324/Documents/repo/SPRING_BOOT_4.0_MAJOR_UPGRADE.md" "This is a fresh new task and ignore any previous context, use release guide at /Users/u802324/Documents/repo/Spring-boot-4.0-Release-Notes.md to upgrade Spring Boot version from 3.5.9 and 4.0 for java project in /Users/u802324/Documents/repo/spring-boot-admin-clone, refactor the source code if necessary until code build is successful, upgrade all submodules in the projects, do not ask any questions or approvals, do not run any git commit nor git push commands"
+You've hit your limit · resets 7pm (America/Los_Angeles)
+
+
+## Cost 
+$3.58 ($11.03 - $7.45)
+
+
+## CC usage tokens 
+
+u802324@u802324s-MacBook-Pro .claude % echo "Start spring 4.0 upgrade 01"           
+Start spring 4.0 upgrade 01
+u802324@u802324s-MacBook-Pro .claude % npx ccusage@latest                
+
+ WARN  Fetching latest model pricing from LiteLLM...                                                                                                                   ccusage 4:51:50 PM
+
+ℹ Loaded pricing for 2391 models                                                                                                                                      ccusage 4:51:50 PM
+
+ ╭──────────────────────────────────────────╮
+ │                                          │
+ │  Claude Code Token Usage Report - Daily  │
+ │                                          │
+ ╰──────────────────────────────────────────╯
+
+┌────────────┬───────────────────────────────────┬───────────┬───────────┬───────────────┬─────────────┬───────────────┬─────────────┐
+│ Date       │ Models                            │     Input │    Output │  Cache Create │  Cache Read │  Total Tokens │  Cost (USD) │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-09 │ - haiku-4-5                       │    15,169 │     4,905 │       264,977 │   2,365,908 │     2,650,959 │       $2.14 │
+│            │ - opus-4-5                        │           │           │               │             │               │             │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-10 │ - haiku-4-5                       │     5,450 │    16,682 │       589,374 │   9,989,123 │    10,600,629 │       $5.30 │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ Total      │                                   │    20,619 │    21,587 │       854,351 │  12,355,031 │    13,251,588 │       $7.45 │
+└────────────┴───────────────────────────────────┴───────────┴───────────┴───────────────┴─────────────┴───────────────┴─────────────┘
+u802324@u802324s-MacBook-Pro .claude % 
+u802324@u802324s-MacBook-Pro .claude % 
+u802324@u802324s-MacBook-Pro .claude % 
+u802324@u802324s-MacBook-Pro .claude % 
+u802324@u802324s-MacBook-Pro .claude % echo "Start spring 4.0 upgrade 01"
+Start spring 4.0 upgrade 01
+u802324@u802324s-MacBook-Pro .claude % npx ccusage@latest                
+
+ WARN  Fetching latest model pricing from LiteLLM...                                                                                                                   ccusage 4:55:46 PM
+
+ℹ Loaded pricing for 2391 models                                                                                                                                      ccusage 4:55:46 PM
+
+ ╭──────────────────────────────────────────╮
+ │                                          │
+ │  Claude Code Token Usage Report - Daily  │
+ │                                          │
+ ╰──────────────────────────────────────────╯
+
+┌────────────┬───────────────────────────────────┬───────────┬───────────┬───────────────┬─────────────┬───────────────┬─────────────┐
+│ Date       │ Models                            │     Input │    Output │  Cache Create │  Cache Read │  Total Tokens │  Cost (USD) │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-09 │ - haiku-4-5                       │    15,169 │     4,905 │       264,977 │   2,365,908 │     2,650,959 │       $2.14 │
+│            │ - opus-4-5                        │           │           │               │             │               │             │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-10 │ - haiku-4-5                       │     5,483 │    17,199 │       644,536 │  10,100,830 │    10,768,048 │       $5.52 │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ Total      │                                   │    20,652 │    22,104 │       909,513 │  12,466,738 │    13,419,007 │       $7.67 │
+└────────────┴───────────────────────────────────┴───────────┴───────────┴───────────────┴─────────────┴───────────────┴─────────────┘
+u802324@u802324s-MacBook-Pro .claude % echo "Post spring 4.0 upgrade 02" 
+Post spring 4.0 upgrade 02
+u802324@u802324s-MacBook-Pro .claude % npx ccusage@latest               
+
+ WARN  Fetching latest model pricing from LiteLLM...                                                                                                                   ccusage 5:22:48 PM
+
+ℹ Loaded pricing for 2391 models                                                                                                                                      ccusage 5:22:48 PM
+
+ ╭──────────────────────────────────────────╮
+ │                                          │
+ │  Claude Code Token Usage Report - Daily  │
+ │                                          │
+ ╰──────────────────────────────────────────╯
+
+┌────────────┬───────────────────────────────────┬───────────┬───────────┬───────────────┬─────────────┬───────────────┬─────────────┐
+│ Date       │ Models                            │     Input │    Output │  Cache Create │  Cache Read │  Total Tokens │  Cost (USD) │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-09 │ - haiku-4-5                       │    15,169 │     4,905 │       264,977 │   2,365,908 │     2,650,959 │       $2.14 │
+│            │ - opus-4-5                        │           │           │               │             │               │             │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-10 │ - haiku-4-5                       │    12,146 │    20,602 │       857,636 │  15,727,181 │    16,617,565 │       $8.05 │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ Total      │                                   │    27,315 │    25,507 │     1,122,613 │  18,093,089 │    19,268,524 │      $10.19 │
+└────────────┴───────────────────────────────────┴───────────┴───────────┴───────────────┴─────────────┴───────────────┴─────────────┘
+u802324@u802324s-MacBook-Pro .claude % echo "Post spring 4.0 upgrade 03 run"
+Post spring 4.0 upgrade 03 run
+u802324@u802324s-MacBook-Pro .claude % npx ccusage@latest                   
+
+ WARN  Fetching latest model pricing from LiteLLM...                                                                                                                   ccusage 5:50:03 PM
+
+ℹ Loaded pricing for 2391 models                                                                                                                                      ccusage 5:50:04 PM
+
+ ╭──────────────────────────────────────────╮
+ │                                          │
+ │  Claude Code Token Usage Report - Daily  │
+ │                                          │
+ ╰──────────────────────────────────────────╯
+
+┌────────────┬───────────────────────────────────┬───────────┬───────────┬───────────────┬─────────────┬───────────────┬─────────────┐
+│ Date       │ Models                            │     Input │    Output │  Cache Create │  Cache Read │  Total Tokens │  Cost (USD) │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-09 │ - haiku-4-5                       │    15,169 │     4,905 │       264,977 │   2,365,908 │     2,650,959 │       $2.14 │
+│            │ - opus-4-5                        │           │           │               │             │               │             │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ 2026-01-10 │ - haiku-4-5                       │    12,338 │    21,494 │       960,060 │  17,282,051 │    18,275,943 │       $8.89 │
+│            │ - sonnet-4-5                      │           │           │               │             │               │             │
+├────────────┼───────────────────────────────────┼───────────┼───────────┼───────────────┼─────────────┼───────────────┼─────────────┤
+│ Total      │                                   │    27,507 │    26,399 │     1,225,037 │  19,647,959 │    20,926,902 │      $11.03 │
+└────────────┴───────────────────────────────────┴───────────┴───────────┴───────────────┴─────────────┴───────────────┴─────────────┘
+u802324@u802324s-MacBook-Pro .claude % 
+
+
+## CC project logs, see below 
+
+991d3494-7f91-4aa7-91e0-e35a1850ab55.jsonl
+ce3d6b5b-a943-4383-b422-71ee46f21413.jsonl
+52ca6895-4464-40dc-bdc1-954c34f00c30.jsonl
