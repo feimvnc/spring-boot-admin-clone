@@ -1,0 +1,518 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Spring Boot Admin                                                  [pom]
+[INFO] Spring Boot Admin Dependencies                                     [pom]
+[INFO] Spring Boot Admin Build                                            [pom]
+[INFO] Spring Boot Admin Server                                           [jar]
+[INFO] Spring Boot Admin Server UI                                        [jar]
+[INFO] Spring Boot Admin Client                                           [jar]
+[INFO] Spring Boot Admin Docs                                             [pom]
+[INFO] Spring Boot Admin Server Cloud                                     [jar]
+[INFO] Spring Boot Admin Server Starter                                   [jar]
+[INFO] Spring Boot Admin Client Starter                                   [jar]
+[INFO] Spring Boot Admin Samples                                          [pom]
+[INFO] Spring Boot Admin Server custom UI                                 [jar]
+[INFO] Spring Boot Admin Sample Servlet                                   [jar]
+[INFO] Spring Boot Admin Sample Reactive                                  [jar]
+[INFO] Spring Boot Admin Sample War                                       [war]
+[INFO] Spring Boot Admin Sample Hazelcast                                 [jar]
+[INFO] Spring Boot Admin Sample Eureka                                    [jar]
+[INFO] Spring Boot Admin Sample Consul                                    [jar]
+[INFO] Spring Boot Admin Sample Zookeeper                                 [jar]
+[INFO] 
+[INFO] ------------------< de.codecentric:spring-boot-admin >------------------
+[INFO] Building Spring Boot Admin 3.5.7-SNAPSHOT                         [1/19]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/target
+[INFO] 
+[INFO] --- flatten:1.7.3:clean (flatten-clean) @ spring-boot-admin ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/.flattened-pom.xml
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin ---
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin:pom:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] -----------< de.codecentric:spring-boot-admin-dependencies >------------
+[INFO] Building Spring Boot Admin Dependencies 3.5.7-SNAPSHOT            [2/19]
+[INFO]   from spring-boot-admin-dependencies/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-dependencies ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-dependencies/target
+[INFO] 
+[INFO] --- flatten:1.7.3:clean (flatten-clean) @ spring-boot-admin-dependencies ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-dependencies/.flattened-pom.xml
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-dependencies ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-dependencies ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-dependencies ---
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-dependencies ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-dependencies:pom:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] ---------------< de.codecentric:spring-boot-admin-build >---------------
+[INFO] Building Spring Boot Admin Build 3.5.7-SNAPSHOT                   [3/19]
+[INFO]   from spring-boot-admin-build/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-build ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-build/target
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-build ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-build ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-build ---
+[INFO] 
+[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-build ---
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-build ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-build:pom:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --------------< de.codecentric:spring-boot-admin-server >---------------
+[INFO] Building Spring Boot Admin Server 3.5.7-SNAPSHOT                  [4/19]
+[INFO]   from spring-boot-admin-server/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-server ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/target
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-server ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-server ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-server ---
+[INFO] 
+[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-server ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-server ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-server ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-server:jar:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-server ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 150 source files with javac [debug parameters target 21] to target/classes
+[WARNING] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/AbstractContentNotifier.java:[105,100] org.springframework.context.expression.MapAccessor in org.springframework.context.expression has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java:[136,100] org.springframework.context.expression.MapAccessor in org.springframework.context.expression has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/OpsGenieNotifier.java:[176,100] org.springframework.context.expression.MapAccessor in org.springframework.context.expression has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/MicrosoftTeamsNotifier.java:[231,100] org.springframework.context.expression.MapAccessor in org.springframework.context.expression has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/FeiShuNotifier.java:[203,53] org.springframework.http.converter.json.Jackson2ObjectMapperBuilder in org.springframework.http.converter.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[68,30] org.springframework.http.codec.json.Jackson2JsonDecoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[68,30] org.springframework.http.codec.json.Jackson2JsonDecoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[68,30] org.springframework.http.codec.json.Jackson2JsonDecoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[68,30] org.springframework.http.codec.json.Jackson2JsonDecoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[68,30] org.springframework.http.codec.json.Jackson2JsonDecoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[70,30] org.springframework.http.codec.json.Jackson2JsonEncoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[70,30] org.springframework.http.codec.json.Jackson2JsonEncoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[70,30] org.springframework.http.codec.json.Jackson2JsonEncoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[70,30] org.springframework.http.codec.json.Jackson2JsonEncoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[70,30] org.springframework.http.codec.json.Jackson2JsonEncoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[76,35] org.springframework.http.converter.json.Jackson2ObjectMapperBuilder in org.springframework.http.converter.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[79,31] org.springframework.http.codec.json.Jackson2JsonDecoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[80,31] org.springframework.http.codec.json.Jackson2JsonEncoder in org.springframework.http.codec.json has been deprecated and marked for removal
+[WARNING] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[475,69] non-varargs call of varargs method with inexact argument type for last parameter;
+  cast to java.lang.Object for a varargs call
+  cast to java.lang.Object[] for a non-varargs call and to suppress this warning
+[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/package-info.java: Some input files use or override a deprecated API.
+[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/package-info.java: Recompile with -Xlint:deprecation for details.
+[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java uses unchecked or unsafe operations.
+[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] -------------< de.codecentric:spring-boot-admin-server-ui >-------------
+[INFO] Building Spring Boot Admin Server UI 3.5.7-SNAPSHOT               [5/19]
+[INFO]   from spring-boot-admin-server-ui/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-server-ui ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui/target
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-server-ui ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-server-ui ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-server-ui ---
+[INFO] 
+[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-server-ui ---
+[INFO] 
+[INFO] --- frontend:1.15.4:install-node-and-npm (install-node-and-npm) @ spring-boot-admin-server-ui ---
+[INFO] Node v22.12.0 is already installed.
+[INFO] 
+[INFO] --- frontend:1.15.4:npm (npm-install) @ spring-boot-admin-server-ui ---
+[INFO] Running 'npm ci --prefer-offline --no-progress --no-audit --silent' in /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
+[INFO] 
+[INFO] --- frontend:1.15.4:npm (npm-build) @ spring-boot-admin-server-ui ---
+[INFO] Running 'npm run build' in /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
+[INFO] 
+[INFO] > build
+[INFO] > vite build --emptyOutDir --sourcemap
+[INFO] 
+[INFO] vite v7.3.0 building client environment for production...
+[INFO] <script src="sba-settings.js"> in "/index.html" can't be bundled without type="module" attribute
+[INFO] transforming...
+[INFO] ✓ 3160 modules transformed.
+[INFO] rendering chunks...
+[INFO] computing gzip size...
+[INFO] [vite-plugin-static-copy] Copied 2 items.
+[INFO] ../../../target/dist/login.html                          1.99 kB │ gzip:   1.02 kB
+[INFO] ../../../target/dist/index.html                          2.08 kB │ gzip:   0.97 kB
+[INFO] ../../../target/dist/assets/index-DMWFqugC.css           5.74 kB │ gzip:   0.90 kB
+[INFO] ../../../target/dist/assets/login-BMeRwJf6.css         594.85 kB │ gzip:  49.22 kB
+[INFO] ../../../target/dist/assets/sba-Bd0B4ogX.css           636.21 kB │ gzip:  57.12 kB
+[INFO] ../../../target/dist/assets/login-Tq6XD8lh.js            2.30 kB │ gzip:   1.16 kB │ map:     6.52 kB
+[INFO] ../../../target/dist/assets/eventsource-BM9dL3IR.js     12.49 kB │ gzip:   4.93 kB │ map:    55.52 kB
+[INFO] ../../../target/dist/assets/index-YshlXPiJ.js          491.54 kB │ gzip: 143.64 kB │ map: 2,481.48 kB
+[INFO] ../../../target/dist/assets/sba-aJeeHHpI.js          2,646.99 kB │ gzip: 731.76 kB │ map: 8,435.73 kB
+[INFO] 
+[INFO] (!) Some chunks are larger than 500 kB after minification. Consider:
+[INFO] - Using dynamic import() to code-split the application
+[INFO] - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+[INFO] - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[INFO] ✓ built in 5.84s
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-server-ui ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-server-ui ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-server-ui:jar:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- resources:3.4.0:copy-resources (copy-resources) @ spring-boot-admin-server-ui ---
+[INFO] Copying 20 resources from target/dist to target/classes/META-INF/spring-boot-admin-server-ui
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-server-ui ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 19 source files with javac [debug parameters target 21] to target/classes
+[WARNING] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui/src/main/java/de/codecentric/boot/admin/server/ui/config/package-info.java: Some input files use or override a deprecated API.
+[INFO] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui/src/main/java/de/codecentric/boot/admin/server/ui/config/package-info.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --------------< de.codecentric:spring-boot-admin-client >---------------
+[INFO] Building Spring Boot Admin Client 3.5.7-SNAPSHOT                  [6/19]
+[INFO]   from spring-boot-admin-client/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-client ---
+[INFO] Deleting /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/target
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-client ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-client ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-client ---
+[INFO] 
+[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-client ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-client ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-client ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-client:jar:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-client ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 29 source files with javac [debug parameters target 21] to target/classes
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+[INFO] 1 warning
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/ClientRuntimeHints.java:[24,44] package org.springframework.boot.web.context does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[32,50] cannot find symbol
+  symbol:   class ServerProperties
+  location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[33,57] package org.springframework.boot.autoconfigure.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[34,57] package org.springframework.boot.autoconfigure.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[35,59] package org.springframework.boot.autoconfigure.web.reactive does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[36,75] package org.springframework.boot.autoconfigure.web.reactive.function.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[37,58] package org.springframework.boot.autoconfigure.web.servlet does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[38,58] package org.springframework.boot.autoconfigure.web.servlet does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[40,44] package org.springframework.boot.http.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[41,44] package org.springframework.boot.http.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[42,43] package org.springframework.boot.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[113,33] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ServletConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[115,33] cannot find symbol
+  symbol:   class DispatcherServletPath
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ServletConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[132,33] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ReactiveConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[133,97] cannot find symbol
+  symbol:   class WebFluxProperties
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ReactiveConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[168,33] cannot find symbol
+  symbol:   class ClientHttpRequestFactoryBuilder
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.RestClientRegistrationClientConfig
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientCloudFoundryAutoConfiguration.java:[30,50] cannot find symbol
+  symbol:   class ServerProperties
+  location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientCloudFoundryAutoConfiguration.java:[62,64] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientCloudFoundryAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/CloudFoundryApplicationFactory.java:[22,50] cannot find symbol
+  symbol:   class ServerProperties
+  location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[28,50] cannot find symbol
+  symbol:   class ServerProperties
+  location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[29,44] package org.springframework.boot.web.context does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/CloudFoundryApplicationFactory.java:[36,25] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.registration.CloudFoundryApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[50,23] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.registration.DefaultApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[67,25] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.registration.DefaultApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[247,44] cannot find symbol
+  symbol:   class WebServerInitializedEvent
+  location: class de.codecentric.boot.admin.client.registration.DefaultApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[22,57] package org.springframework.boot.autoconfigure.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[23,75] package org.springframework.boot.autoconfigure.web.reactive.function.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[22,50] cannot find symbol
+  symbol:   class ServerProperties
+  location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[23,59] package org.springframework.boot.autoconfigure.web.reactive does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[35,23] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[37,23] cannot find symbol
+  symbol:   class WebFluxProperties
+  location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[42,25] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[43,66] cannot find symbol
+  symbol:   class WebFluxProperties
+  location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[23,50] cannot find symbol
+  symbol:   class ServerProperties
+  location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[24,58] package org.springframework.boot.autoconfigure.web.servlet does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[36,23] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[42,23] cannot find symbol
+  symbol:   class DispatcherServletPath
+  location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[45,25] cannot find symbol
+  symbol:   class ServerProperties
+  location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[47,25] cannot find symbol
+  symbol:   class DispatcherServletPath
+  location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[73,59] cannot find symbol
+  symbol: class RestClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[74,17] cannot find symbol
+  symbol: class RestTemplateAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[74,54] cannot find symbol
+  symbol: class WebClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[75,84] cannot find symbol
+  symbol: class ServerProperties
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[106,29] cannot find symbol
+  symbol:   class DispatcherServletAutoConfiguration
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[142,28] cannot find symbol
+  symbol:   class RestTemplateBuilder
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[162,56] cannot find symbol
+  symbol:   class ClientHttpRequestFactoryBuilder
+  location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[31,59] cannot find symbol
+  symbol: class RestTemplateAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[32,17] cannot find symbol
+  symbol: class WebClientAutoConfiguration
+[INFO] 48 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Spring Boot Admin 3.5.7-SNAPSHOT:
+[INFO] 
+[INFO] Spring Boot Admin .................................. SUCCESS [  0.592 s]
+[INFO] Spring Boot Admin Dependencies ..................... SUCCESS [  0.032 s]
+[INFO] Spring Boot Admin Build ............................ SUCCESS [  0.072 s]
+[INFO] Spring Boot Admin Server ........................... SUCCESS [  3.488 s]
+[INFO] Spring Boot Admin Server UI ........................ SUCCESS [ 11.930 s]
+[INFO] Spring Boot Admin Client ........................... FAILURE [  0.507 s]
+[INFO] Spring Boot Admin Docs ............................. SKIPPED
+[INFO] Spring Boot Admin Server Cloud ..................... SKIPPED
+[INFO] Spring Boot Admin Server Starter ................... SKIPPED
+[INFO] Spring Boot Admin Client Starter ................... SKIPPED
+[INFO] Spring Boot Admin Samples .......................... SKIPPED
+[INFO] Spring Boot Admin Server custom UI ................. SKIPPED
+[INFO] Spring Boot Admin Sample Servlet ................... SKIPPED
+[INFO] Spring Boot Admin Sample Reactive .................. SKIPPED
+[INFO] Spring Boot Admin Sample War ....................... SKIPPED
+[INFO] Spring Boot Admin Sample Hazelcast ................. SKIPPED
+[INFO] Spring Boot Admin Sample Eureka .................... SKIPPED
+[INFO] Spring Boot Admin Sample Consul .................... SKIPPED
+[INFO] Spring Boot Admin Sample Zookeeper ................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  16.765 s
+[INFO] Finished at: 2026-01-10T17:26:42-08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile) on project spring-boot-admin-client: Compilation failure: Compilation failure: 
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/ClientRuntimeHints.java:[24,44] package org.springframework.boot.web.context does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[32,50] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[33,57] package org.springframework.boot.autoconfigure.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[34,57] package org.springframework.boot.autoconfigure.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[35,59] package org.springframework.boot.autoconfigure.web.reactive does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[36,75] package org.springframework.boot.autoconfigure.web.reactive.function.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[37,58] package org.springframework.boot.autoconfigure.web.servlet does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[38,58] package org.springframework.boot.autoconfigure.web.servlet does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[40,44] package org.springframework.boot.http.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[41,44] package org.springframework.boot.http.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[42,43] package org.springframework.boot.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[113,33] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ServletConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[115,33] cannot find symbol
+[ERROR]   symbol:   class DispatcherServletPath
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ServletConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[132,33] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ReactiveConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[133,97] cannot find symbol
+[ERROR]   symbol:   class WebFluxProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.ReactiveConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[168,33] cannot find symbol
+[ERROR]   symbol:   class ClientHttpRequestFactoryBuilder
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration.RestClientRegistrationClientConfig
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientCloudFoundryAutoConfiguration.java:[30,50] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientCloudFoundryAutoConfiguration.java:[62,64] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientCloudFoundryAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/CloudFoundryApplicationFactory.java:[22,50] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[28,50] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[29,44] package org.springframework.boot.web.context does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/CloudFoundryApplicationFactory.java:[36,25] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.CloudFoundryApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[50,23] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.DefaultApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[67,25] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.DefaultApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/DefaultApplicationFactory.java:[247,44] cannot find symbol
+[ERROR]   symbol:   class WebServerInitializedEvent
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.DefaultApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[22,57] package org.springframework.boot.autoconfigure.web.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[23,75] package org.springframework.boot.autoconfigure.web.reactive.function.client does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[22,50] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[23,59] package org.springframework.boot.autoconfigure.web.reactive does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[35,23] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[37,23] cannot find symbol
+[ERROR]   symbol:   class WebFluxProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[42,25] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ReactiveApplicationFactory.java:[43,66] cannot find symbol
+[ERROR]   symbol:   class WebFluxProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ReactiveApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[23,50] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: package org.springframework.boot.autoconfigure.web
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[24,58] package org.springframework.boot.autoconfigure.web.servlet does not exist
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[36,23] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[42,23] cannot find symbol
+[ERROR]   symbol:   class DispatcherServletPath
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[45,25] cannot find symbol
+[ERROR]   symbol:   class ServerProperties
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/registration/ServletApplicationFactory.java:[47,25] cannot find symbol
+[ERROR]   symbol:   class DispatcherServletPath
+[ERROR]   location: class de.codecentric.boot.admin.client.registration.ServletApplicationFactory
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[73,59] cannot find symbol
+[ERROR]   symbol: class RestClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[74,17] cannot find symbol
+[ERROR]   symbol: class RestTemplateAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[74,54] cannot find symbol
+[ERROR]   symbol: class WebClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[75,84] cannot find symbol
+[ERROR]   symbol: class ServerProperties
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[106,29] cannot find symbol
+[ERROR]   symbol:   class DispatcherServletAutoConfiguration
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[142,28] cannot find symbol
+[ERROR]   symbol:   class RestTemplateBuilder
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringBootAdminClientAutoConfiguration.java:[162,56] cannot find symbol
+[ERROR]   symbol:   class ClientHttpRequestFactoryBuilder
+[ERROR]   location: class de.codecentric.boot.admin.client.config.SpringBootAdminClientAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[31,59] cannot find symbol
+[ERROR]   symbol: class RestTemplateAutoConfiguration
+[ERROR] /Users/u802324/Documents/repo/spring-boot-admin-clone/spring-boot-admin-client/src/main/java/de/codecentric/boot/admin/client/config/SpringNativeClientAutoConfiguration.java:[32,17] cannot find symbol
+[ERROR]   symbol: class WebClientAutoConfiguration
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :spring-boot-admin-client

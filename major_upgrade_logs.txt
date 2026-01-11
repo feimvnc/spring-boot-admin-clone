@@ -1,0 +1,7 @@
+## Encountered error of "You've hit your limit" when using CC CLI.
+
+claude -p --dangerously-skip-permissions --model claude-sonnet-4-5-20250929 --system-prompt-file "/Users/u802324/Documents/repo/SPRING_BOOT_4.0_MAJOR_UPGRADE.md" "This is a fresh new task and ignore any previous context, use release guide at /Users/u802324/Documents/repo/Spring-boot-4.0-Release-Notes.md to upgrade Spring Boot version from 3.5.9 and 4.0 for java project in /Users/u802324/Documents/repo/spring-boot-admin-clone, refactor the source code if necessary until code build is successful, upgrade all submodules in the projects, do not ask any questions or approvals, do not run any git commit nor git push commands"
+
+You've hit your limit · resets 7pm (America/Los_Angeles)
+
+(base) u802324@u802324s-MacBook-Pro spring-boot-admin-clone % 
