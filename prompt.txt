@@ -1,0 +1,1 @@
+This is a fresh new task and ignore any previous context, use system prompt file /workspace/project/LANGUAGE_UPGRADE_SYSTEM.md to upgrade java project in /workspace/project/cc_analysis from java 17 to java 21, do not run any git commit nor git push commands
