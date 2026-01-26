@@ -36,6 +36,7 @@ import org.springframework.util.StringUtils;
  * @author Johannes Edmeier
  */
 @lombok.Data
+@lombok.Builder(toBuilder = true)
 @ToString(exclude = "metadata")
 public final class Registration implements Serializable {
 
