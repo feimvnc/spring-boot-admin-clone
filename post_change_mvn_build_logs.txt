@@ -1,0 +1,1029 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Spring Boot Admin                                                  [pom]
+[INFO] Spring Boot Admin Dependencies                                     [pom]
+[INFO] Spring Boot Admin Build                                            [pom]
+[INFO] Spring Boot Admin Server                                           [jar]
+[INFO] Spring Boot Admin Server UI                                        [jar]
+[INFO] Spring Boot Admin Client                                           [jar]
+[INFO] Spring Boot Admin Docs                                             [pom]
+[INFO] Spring Boot Admin Server Cloud                                     [jar]
+[INFO] Spring Boot Admin Server Starter                                   [jar]
+[INFO] Spring Boot Admin Client Starter                                   [jar]
+[INFO] Spring Boot Admin Samples                                          [pom]
+[INFO] Spring Boot Admin Server custom UI                                 [jar]
+[INFO] Spring Boot Admin Sample Servlet                                   [jar]
+[INFO] Spring Boot Admin Sample Reactive                                  [jar]
+[INFO] Spring Boot Admin Sample War                                       [war]
+[INFO] Spring Boot Admin Sample Hazelcast                                 [jar]
+[INFO] Spring Boot Admin Sample Eureka                                    [jar]
+[INFO] Spring Boot Admin Sample Consul                                    [jar]
+[INFO] Spring Boot Admin Sample Zookeeper                                 [jar]
+[INFO] 
+[INFO] ------------------< de.codecentric:spring-boot-admin >------------------
+[INFO] Building Spring Boot Admin 3.5.7-SNAPSHOT                         [1/19]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin ---
+[INFO] Deleting /Users/appleseed/Documents/repo/spring-boot-admin-clone/target
+[INFO] 
+[INFO] --- flatten:1.7.3:clean (flatten-clean) @ spring-boot-admin ---
+[INFO] Deleting /Users/appleseed/Documents/repo/spring-boot-admin-clone/.flattened-pom.xml
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin ---
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin:pom:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (attach-sources) @ spring-boot-admin ---
+[INFO] 
+[INFO] --- javadoc:3.12.0:jar (attach-javadocs) @ spring-boot-admin ---
+[INFO] Not executing Javadoc as the project is not a Java classpath-capable package
+[INFO] 
+[INFO] -----------< de.codecentric:spring-boot-admin-dependencies >------------
+[INFO] Building Spring Boot Admin Dependencies 3.5.7-SNAPSHOT            [2/19]
+[INFO]   from spring-boot-admin-dependencies/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-dependencies ---
+[INFO] Deleting /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-dependencies/target
+[INFO] 
+[INFO] --- flatten:1.7.3:clean (flatten-clean) @ spring-boot-admin-dependencies ---
+[INFO] Deleting /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-dependencies/.flattened-pom.xml
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-dependencies ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-dependencies ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-dependencies ---
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-dependencies ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-dependencies:pom:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (attach-sources) @ spring-boot-admin-dependencies ---
+[INFO] 
+[INFO] --- javadoc:3.12.0:jar (attach-javadocs) @ spring-boot-admin-dependencies ---
+[INFO] Not executing Javadoc as the project is not a Java classpath-capable package
+[INFO] 
+[INFO] ---------------< de.codecentric:spring-boot-admin-build >---------------
+[INFO] Building Spring Boot Admin Build 3.5.7-SNAPSHOT                   [3/19]
+[INFO]   from spring-boot-admin-build/pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-build ---
+[INFO] Deleting /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-build/target
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-build ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-build ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-build ---
+[INFO] 
+[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-build ---
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-build ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-build:pom:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (attach-sources) @ spring-boot-admin-build ---
+[INFO] 
+[INFO] --- javadoc:3.12.0:jar (attach-javadocs) @ spring-boot-admin-build ---
+[INFO] Not executing Javadoc as the project is not a Java classpath-capable package
+[INFO] 
+[INFO] --------------< de.codecentric:spring-boot-admin-server >---------------
+[INFO] Building Spring Boot Admin Server 3.5.7-SNAPSHOT                  [4/19]
+[INFO]   from spring-boot-admin-server/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-server ---
+[INFO] Deleting /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/target
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-server ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-server ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-server ---
+[INFO] 
+[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-server ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-server ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-server ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-server:jar:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-server ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 150 source files with javac [debug parameters release 21] to target/classes
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java:[475,69] non-varargs call of varargs method with inexact argument type for last parameter;
+  cast to java.lang.Object for a varargs call
+  cast to java.lang.Object[] for a non-varargs call and to suppress this warning
+[INFO] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java uses unchecked or unsafe operations.
+[INFO] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverters.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ spring-boot-admin-server ---
+[INFO] Copying 27 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ spring-boot-admin-server ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 95 source files with javac [debug parameters release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ spring-boot-admin-server ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.codecentric.boot.admin.server.notify.NotificationTriggerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.932 s -- in de.codecentric.boot.admin.server.notify.NotificationTriggerTest
+[INFO] Running de.codecentric.boot.admin.server.notify.PagerdutyNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.330 s -- in de.codecentric.boot.admin.server.notify.PagerdutyNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.RemindingNotifierTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.153 s -- in de.codecentric.boot.admin.server.notify.RemindingNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.FeiShuNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.163 s -- in de.codecentric.boot.admin.server.notify.FeiShuNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.CompositeNotifierTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in de.codecentric.boot.admin.server.notify.CompositeNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.TelegramNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in de.codecentric.boot.admin.server.notify.TelegramNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.OpsGenieNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in de.codecentric.boot.admin.server.notify.OpsGenieNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.HazelcastNotificationTriggerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.214 s -- in de.codecentric.boot.admin.server.notify.HazelcastNotificationTriggerTest
+[INFO] Running de.codecentric.boot.admin.server.notify.WebexNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in de.codecentric.boot.admin.server.notify.WebexNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.SlackNotifierTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in de.codecentric.boot.admin.server.notify.SlackNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.LetsChatNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.notify.LetsChatNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.HipchatNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.notify.HipchatNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.MailNotifierIntegrationTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.095 s -- in de.codecentric.boot.admin.server.notify.MailNotifierIntegrationTest
+[INFO] Running de.codecentric.boot.admin.server.notify.DiscordNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.notify.DiscordNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.RocketChatNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.notify.RocketChatNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.MattermostNotifierTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in de.codecentric.boot.admin.server.notify.MattermostNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.MailNotifierTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.151 s -- in de.codecentric.boot.admin.server.notify.MailNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.MicrosoftTeamsNotifierTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in de.codecentric.boot.admin.server.notify.MicrosoftTeamsNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.filter.InstanceIdNotificationFilterTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.notify.filter.InstanceIdNotificationFilterTest
+[INFO] Running de.codecentric.boot.admin.server.notify.filter.FilteringNotifierTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in de.codecentric.boot.admin.server.notify.filter.FilteringNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.notify.filter.web.NotificationFilterControllerTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.099 s -- in de.codecentric.boot.admin.server.notify.filter.web.NotificationFilterControllerTest
+[INFO] Running de.codecentric.boot.admin.server.notify.filter.InstanceNameNotificationFilterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.107 s -- in de.codecentric.boot.admin.server.notify.filter.InstanceNameNotificationFilterTest
+[INFO] Running de.codecentric.boot.admin.server.notify.DingTalkNotifierTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in de.codecentric.boot.admin.server.notify.DingTalkNotifierTest
+[INFO] Running de.codecentric.boot.admin.server.config.AdminServerAutoConfigurationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.38 s -- in de.codecentric.boot.admin.server.config.AdminServerAutoConfigurationTest
+[INFO] Running de.codecentric.boot.admin.server.config.AdminServerCloudFoundryAutoConfigurationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.241 s -- in de.codecentric.boot.admin.server.config.AdminServerCloudFoundryAutoConfigurationTest
+[INFO] Running de.codecentric.boot.admin.server.config.SpringBootAdminServerEnabledConditionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 s -- in de.codecentric.boot.admin.server.config.SpringBootAdminServerEnabledConditionTest
+[INFO] Running de.codecentric.boot.admin.server.config.AdminServerInstanceWebClientConfigurationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.083 s -- in de.codecentric.boot.admin.server.config.AdminServerInstanceWebClientConfigurationTest
+[INFO] Running de.codecentric.boot.admin.server.config.AdminServerPropertiesTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in de.codecentric.boot.admin.server.config.AdminServerPropertiesTest
+[INFO] Running de.codecentric.boot.admin.server.config.AdminServerNotifierAutoConfigurationTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 35.87 s -- in de.codecentric.boot.admin.server.config.AdminServerNotifierAutoConfigurationTest
+[INFO] Running de.codecentric.boot.admin.server.web.servlet.InstancesProxyControllerIntegrationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.514 s -- in de.codecentric.boot.admin.server.web.servlet.InstancesProxyControllerIntegrationTest
+[INFO] Running de.codecentric.boot.admin.server.web.reactive.InstancesProxyControllerIntegrationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.42 s -- in de.codecentric.boot.admin.server.web.reactive.InstancesProxyControllerIntegrationTest
+[INFO] Running de.codecentric.boot.admin.server.web.InstancesControllerIntegrationTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.87 s -- in de.codecentric.boot.admin.server.web.InstancesControllerIntegrationTest
+[INFO] Running de.codecentric.boot.admin.server.web.PathUtilsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.web.PathUtilsTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.CompositeHttpHeadersProviderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.web.client.CompositeHttpHeadersProviderTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.reactive.CompositeReactiveHttpHeadersProviderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in de.codecentric.boot.admin.server.web.client.reactive.CompositeReactiveHttpHeadersProviderTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.LegacyEndpointConvertersTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.046 s -- in de.codecentric.boot.admin.server.web.client.LegacyEndpointConvertersTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.BasicAuthHttpHeaderProviderTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.web.client.BasicAuthHttpHeaderProviderTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceWebClientTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.web.client.InstanceWebClientTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.CloudFoundryHttpHeaderProviderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.web.client.CloudFoundryHttpHeaderProviderTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$CookieHandling
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.046 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$CookieHandling
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$LogfileAcceptWorkaround
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$LogfileAcceptWorkaround
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$Timeout
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.009 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$Timeout
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$RewriteEndpointUrl
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$RewriteEndpointUrl
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$AddDefaultHeaders
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$AddDefaultHeaders
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$AddHeadersReactive
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$AddHeadersReactive
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$AddHeaders
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$AddHeaders
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$Retry
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$Retry
+[INFO] Running de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$ConvertLegacyEndpoints
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest$ConvertLegacyEndpoints
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.073 s -- in de.codecentric.boot.admin.server.web.client.InstanceExchangeFilterFunctionsTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.cookies.JdkPerInstanceCookieStoreTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s -- in de.codecentric.boot.admin.server.web.client.cookies.JdkPerInstanceCookieStoreTest
+[INFO] Running de.codecentric.boot.admin.server.web.client.cookies.CookieStoreCleanupTriggerTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.107 s -- in de.codecentric.boot.admin.server.web.client.cookies.CookieStoreCleanupTriggerTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.StatusInfoMixinTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in de.codecentric.boot.admin.server.utils.jackson.StatusInfoMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceRegistrationUpdatedEventMixinTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceRegistrationUpdatedEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceEventMixinTest$InstanceEventTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceEventMixinTest$InstanceEventTests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceEndpointsDetectedEventMixinTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceEndpointsDetectedEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.EndpointMixinTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.utils.jackson.EndpointMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceStatusChangedEventMixinTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceStatusChangedEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceDeregisteredEventMixinTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceDeregisteredEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceIdMixinTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceIdMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InfoMixinTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.utils.jackson.InfoMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceInfoChangedEventMixinTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceInfoChangedEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.TagsMixinTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.utils.jackson.TagsMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.InstanceRegisteredEventMixinTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in de.codecentric.boot.admin.server.utils.jackson.InstanceRegisteredEventMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.BuildVersionMixinTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.utils.jackson.BuildVersionMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.EndpointsMixinTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.utils.jackson.EndpointsMixinTest
+[INFO] Running de.codecentric.boot.admin.server.utils.jackson.RegistrationDeserializerTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in de.codecentric.boot.admin.server.utils.jackson.RegistrationDeserializerTest
+[INFO] Running de.codecentric.boot.admin.server.AdminServletApplicationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.327 s -- in de.codecentric.boot.admin.server.AdminServletApplicationTest
+[INFO] Running de.codecentric.boot.admin.server.eventstore.HazelcastEventStoreTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.245 s -- in de.codecentric.boot.admin.server.eventstore.HazelcastEventStoreTest
+[INFO] Running de.codecentric.boot.admin.server.eventstore.InMemoryEventStoreTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in de.codecentric.boot.admin.server.eventstore.InMemoryEventStoreTest
+[INFO] Running de.codecentric.boot.admin.server.eventstore.HazelcastEventStoreWithClientConfigTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.530 s -- in de.codecentric.boot.admin.server.eventstore.HazelcastEventStoreWithClientConfigTest
+[INFO] Running de.codecentric.boot.admin.server.eventstore.HazelcastEventStoreWithServerConfigTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.480 s -- in de.codecentric.boot.admin.server.eventstore.HazelcastEventStoreWithServerConfigTest
+[INFO] Running de.codecentric.boot.admin.server.AdminReactiveApplicationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.435 s -- in de.codecentric.boot.admin.server.AdminReactiveApplicationTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.RegistrationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in de.codecentric.boot.admin.server.domain.values.RegistrationTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.BuildVersionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in de.codecentric.boot.admin.server.domain.values.BuildVersionTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.EndpointsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.domain.values.EndpointsTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.InstanceIdTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.domain.values.InstanceIdTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.StatusInfoTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.domain.values.StatusInfoTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.InfoTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.domain.values.InfoTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.EndpointTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in de.codecentric.boot.admin.server.domain.values.EndpointTest
+[INFO] Running de.codecentric.boot.admin.server.domain.values.TagsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.domain.values.TagsTest
+[INFO] Running de.codecentric.boot.admin.server.domain.entities.InstanceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.domain.entities.InstanceTest
+[INFO] Running de.codecentric.boot.admin.server.domain.entities.EventsourcingInstanceRepositoryTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in de.codecentric.boot.admin.server.domain.entities.EventsourcingInstanceRepositoryTest
+[INFO] Running de.codecentric.boot.admin.server.domain.entities.SnapshottingInstanceRepositoryTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.084 s -- in de.codecentric.boot.admin.server.domain.entities.SnapshottingInstanceRepositoryTest
+[INFO] Running de.codecentric.boot.admin.server.services.InfoUpdateTriggerTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.031 s -- in de.codecentric.boot.admin.server.services.InfoUpdateTriggerTest
+[INFO] Running de.codecentric.boot.admin.server.services.IntervalCheckTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.84 s -- in de.codecentric.boot.admin.server.services.IntervalCheckTest
+[INFO] Running de.codecentric.boot.admin.server.services.endpoints.QueryIndexEndpointStrategyTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.274 s -- in de.codecentric.boot.admin.server.services.endpoints.QueryIndexEndpointStrategyTest
+[INFO] Running de.codecentric.boot.admin.server.services.endpoints.ChainingStrategyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in de.codecentric.boot.admin.server.services.endpoints.ChainingStrategyTest
+[INFO] Running de.codecentric.boot.admin.server.services.endpoints.ProbeEndpointsStrategyTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.551 s -- in de.codecentric.boot.admin.server.services.endpoints.ProbeEndpointsStrategyTest
+[INFO] Running de.codecentric.boot.admin.server.services.ApplicationRegistryTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in de.codecentric.boot.admin.server.services.ApplicationRegistryTest
+[INFO] Running de.codecentric.boot.admin.server.services.StatusUpdateTriggerTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.885 s -- in de.codecentric.boot.admin.server.services.StatusUpdateTriggerTest
+[INFO] Running de.codecentric.boot.admin.server.services.EndpointDetectorTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.152 s -- in de.codecentric.boot.admin.server.services.EndpointDetectorTest
+[INFO] Running de.codecentric.boot.admin.server.services.EndpointDetectionTriggerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.574 s -- in de.codecentric.boot.admin.server.services.EndpointDetectionTriggerTest
+[INFO] Running de.codecentric.boot.admin.server.services.InfoUpdaterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.766 s -- in de.codecentric.boot.admin.server.services.InfoUpdaterTest
+[INFO] Running de.codecentric.boot.admin.server.services.InstanceRegistryTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.services.InstanceRegistryTest
+[INFO] Running de.codecentric.boot.admin.server.services.CloudFoundryInstanceIdGeneratorTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in de.codecentric.boot.admin.server.services.CloudFoundryInstanceIdGeneratorTest
+[INFO] Running de.codecentric.boot.admin.server.services.StatusUpdaterTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.671 s -- in de.codecentric.boot.admin.server.services.StatusUpdaterTest
+[INFO] Running de.codecentric.boot.admin.server.AdminApplicationHazelcastTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.530 s -- in de.codecentric.boot.admin.server.AdminApplicationHazelcastTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 388, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ spring-boot-admin-server ---
+[INFO] Building jar: /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/target/spring-boot-admin-server-3.5.7-SNAPSHOT.jar
+[INFO] 
+[INFO] --- source:3.4.0:jar-no-fork (attach-sources) @ spring-boot-admin-server ---
+[INFO] Building jar: /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/target/spring-boot-admin-server-3.5.7-SNAPSHOT-sources.jar
+[INFO] 
+[INFO] --- javadoc:3.12.0:jar (attach-javadocs) @ spring-boot-admin-server ---
+[WARNING] Javadoc Warnings
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/EnableAdminServer.java:28: warning: no main description
+[WARNING] * @author Dennis Schulte
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/LegacyEndpointConverter.java:25: warning: no main description
+[WARNING] * @author Johannes Edmeier
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/EndpointDetector.java:30: warning: no main description
+[WARNING] * @author Johannes Edmeier
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/package-info.java:20: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.config;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/domain/entities/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.domain.entities;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/domain/events/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.domain.events;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/domain/values/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.domain.values;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/eventstore/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.eventstore;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.notify;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.notify.filter;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/web/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.notify.filter.web;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.services;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/endpoints/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.services.endpoints;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/utils/jackson/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.utils.jackson;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.web;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.web.client;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/cookies/package-info.java:19: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.web.client.cookies;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/client/exception/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.web.client.exception;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/reactive/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.web.reactive;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/servlet/package-info.java:21: warning: no comment
+[WARNING] package de.codecentric.boot.admin.server.web.servlet;
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/AbstractContentNotifier.java:78: warning: no comment
+[WARNING] public AbstractContentNotifier(InstanceRepository repository) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/AbstractContentNotifier.java:84: warning: no comment
+[WARNING] public String getMessage() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/AbstractContentNotifier.java:88: warning: no comment
+[WARNING] public void setMessage(String message) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/AbstractEventHandler.java:32: warning: no comment
+[WARNING] public abstract class AbstractEventHandler<T extends InstanceEvent> {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/AbstractEventHandler.java:46: warning: no comment
+[WARNING] protected AbstractEventHandler(Publisher<InstanceEvent> publisher, Class<T> eventType) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/AbstractEventHandler.java:66: warning: no comment
+[WARNING] protected Scheduler createScheduler() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/AbstractEventHandler.java:64: warning: no comment
+[WARNING] protected abstract Publisher<Void> handle(Flux<T> publisher);
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/AbstractEventHandler.java:51: warning: no comment
+[WARNING] public void start() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/services/AbstractEventHandler.java:70: warning: no comment
+[WARNING] public void stop() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractEventNotifier.java:41: warning: no comment
+[WARNING] protected AbstractEventNotifier(InstanceRepository repository) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractEventNotifier.java:62: warning: no comment
+[WARNING] protected abstract Mono<Void> doNotify(InstanceEvent event, Instance instance);
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractEventNotifier.java:72: warning: no comment
+[WARNING] public boolean isEnabled() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/Notifier.java:30: warning: no comment
+[WARNING] Mono<Void> notify(InstanceEvent event);
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractEventNotifier.java:68: warning: no comment
+[WARNING] public void setEnabled(boolean enabled) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractEventNotifier.java:58: warning: no comment
+[WARNING] protected boolean shouldNotify(InstanceEvent event, Instance instance) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/AbstractNotificationFilter.java:21: warning: no comment
+[WARNING] public abstract class AbstractNotificationFilter implements NotificationFilter {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/AbstractNotificationFilter.java:27: warning: no comment
+[WARNING] public AbstractNotificationFilter() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/filter/NotificationFilter.java:24: warning: no comment
+[WARNING] String getId();
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractStatusChangeNotifier.java:47: warning: no comment
+[WARNING] public AbstractStatusChangeNotifier(InstanceRepository repository) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractStatusChangeNotifier.java:87: warning: no comment
+[WARNING] public String[] getIgnoreChanges() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractStatusChangeNotifier.java:68: warning: no comment
+[WARNING] protected final String getLastStatus(InstanceId instanceId) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractStatusChangeNotifier.java:81: warning: no comment
+[WARNING] public void setIgnoreChanges(String[] ignoreChanges) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/AbstractStatusChangeNotifier.java:72: warning: no comment
+[WARNING] protected void updateLastStatus(InstanceEvent event) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/reactive/AdminControllerHandlerMapping.java:30: warning: no comment
+[WARNING] public class AdminControllerHandlerMapping extends RequestMappingHandlerMapping {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/reactive/AdminControllerHandlerMapping.java:34: warning: no comment
+[WARNING] public AdminControllerHandlerMapping(String adminContextPath) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/servlet/AdminControllerHandlerMapping.java:31: warning: no comment
+[WARNING] public class AdminControllerHandlerMapping extends RequestMappingHandlerMapping {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/web/servlet/AdminControllerHandlerMapping.java:35: warning: no comment
+[WARNING] public AdminControllerHandlerMapping(String adminContextPath) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:65: warning: no comment
+[WARNING] public class AdminServerAutoConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:69: warning: no comment
+[WARNING] public AdminServerAutoConfiguration(AdminServerProperties adminServerProperties) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:88: warning: no comment
+[WARNING] public ApplicationRegistry applicationRegistry(InstanceRegistry instanceRegistry,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:137: warning: no comment
+[WARNING] public EndpointDetectionTrigger endpointDetectionTrigger(EndpointDetector endpointDetector,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:126: warning: no comment
+[WARNING] public EndpointDetector endpointDetector(InstanceRepository instanceRepository,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:159: warning: no comment
+[WARNING] public InMemoryEventStore eventStore() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:144: warning: no comment
+[WARNING] public InfoUpdater infoUpdater(InstanceRepository instanceRepository,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:151: warning: no comment
+[WARNING] public InfoUpdateTrigger infoUpdateTrigger(InfoUpdater infoUpdater, Publisher<InstanceEvent> events) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:75: warning: no comment
+[WARNING] public InstanceFilter instanceFilter() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:95: warning: no comment
+[WARNING] public InstanceIdGenerator instanceIdGenerator() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:81: warning: no comment
+[WARNING] public InstanceRegistry instanceRegistry(InstanceRepository instanceRepository,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:165: warning: no comment
+[WARNING] public SnapshottingInstanceRepository instanceRepository(InstanceEventStore eventStore) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:101: warning: no comment
+[WARNING] public StatusUpdater statusUpdater(InstanceRepository instanceRepository,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerAutoConfiguration.java:108: warning: no comment
+[WARNING] public StatusUpdateTrigger statusUpdateTrigger(StatusUpdater statusUpdater, Publisher<InstanceEvent> events) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerCloudFoundryAutoConfiguration.java:36: warning: no comment
+[WARNING] public class AdminServerCloudFoundryAutoConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerCloudFoundryAutoConfiguration.java:36: warning: use of default constructor, which does not provide a comment
+[WARNING] public class AdminServerCloudFoundryAutoConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerCloudFoundryAutoConfiguration.java:46: warning: no comment
+[WARNING] public CloudFoundryHttpHeaderProvider cloudFoundryHttpHeaderProvider() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerCloudFoundryAutoConfiguration.java:40: warning: no comment
+[WARNING] public InstanceIdGenerator instanceIdGenerator() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:51: warning: no comment
+[WARNING] public class AdminServerHazelcastAutoConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:69: warning: no comment
+[WARNING] public static class NotifierTriggerConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:53: warning: no comment
+[WARNING] public static final String DEFAULT_NAME_EVENT_STORE_MAP = "spring-boot-admin-event-store";
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:55: warning: no comment
+[WARNING] public static final String DEFAULT_NAME_SENT_NOTIFICATIONS_MAP = "spring-boot-admin-sent-notifications";
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:51: warning: use of default constructor, which does not provide a comment
+[WARNING] public class AdminServerHazelcastAutoConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:62: warning: no comment
+[WARNING] public HazelcastEventStore eventStore(HazelcastInstance hazelcastInstance) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:69: warning: use of default constructor, which does not provide a comment
+[WARNING] public static class NotifierTriggerConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerHazelcastAutoConfiguration.java:76: warning: no comment
+[WARNING] public NotificationTrigger notificationTrigger(HazelcastInstance hazelcastInstance, Notifier notifier,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:51: warning: no comment
+[WARNING] public class AdminServerInstanceWebClientConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:252: warning: no comment
+[WARNING] protected static class CookieStoreConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:162: warning: no comment
+[WARNING] protected static class HttpHeadersProviderConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:69: warning: no comment
+[WARNING] protected static class InstanceExchangeFiltersConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:181: warning: no comment
+[WARNING] protected static class LegacyEndpointConvertersConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:55: warning: no comment
+[WARNING] public AdminServerInstanceWebClientConfiguration(ObjectProvider<InstanceWebClientCustomizer> customizers,
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:64: warning: no comment
+[WARNING] public InstanceWebClient.Builder instanceWebClientBuilder() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:252: warning: use of default constructor, which does not provide a comment
+[WARNING] protected static class CookieStoreConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:162: warning: use of default constructor, which does not provide a comment
+[WARNING] protected static class HttpHeadersProviderConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:166: warning: no comment
+[WARNING] public BasicAuthHttpHeaderProvider basicAuthHttpHeadersProvider(AdminServerProperties adminServerProperties) {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:80: warning: no comment
+[WARNING] protected static class DefaultInstanceExchangeFiltersConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:69: warning: use of default constructor, which does not provide a comment
+[WARNING] protected static class InstanceExchangeFiltersConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:74: warning: no comment
+[WARNING] public InstanceWebClientCustomizer filterInstanceWebClientCustomizer(
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:80: warning: use of default constructor, which does not provide a comment
+[WARNING] protected static class DefaultInstanceExchangeFiltersConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:86: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction addHeadersInstanceExchangeFilter(
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:95: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction addReactiveHeadersInstanceExchangeFilter(
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:134: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction cookieHandlingInstanceExchangeFilter(
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:119: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction legacyEndpointConverterInstanceExchangeFilter(
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:127: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction logfileAcceptWorkaround() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:142: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction retryInstanceExchangeFilter(
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:104: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction rewriteEndpointUrlInstanceExchangeFilter() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:111: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction setDefaultAcceptHeaderInstanceExchangeFilter() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:151: warning: no comment
+[WARNING] public InstanceExchangeFilterFunction timeoutInstanceExchangeFilter(
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:181: warning: use of default constructor, which does not provide a comment
+[WARNING] protected static class LegacyEndpointConvertersConfiguration {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:227: warning: no comment
+[WARNING] public LegacyEndpointConverter beansLegacyEndpointConverter() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:233: warning: no comment
+[WARNING] public LegacyEndpointConverter configpropsLegacyEndpointConverter() {
+[WARNING] ^
+[WARNING] /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerInstanceWebClientConfiguration.java:197: warning: no comment
+[WARNING] public LegacyEndpointConverter envLegacyEndpointConverter() {
+[WARNING] ^
+[WARNING] 100 warnings
+[INFO] Building jar: /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server/target/spring-boot-admin-server-3.5.7-SNAPSHOT-javadoc.jar
+[INFO] 
+[INFO] -------------< de.codecentric:spring-boot-admin-server-ui >-------------
+[INFO] Building Spring Boot Admin Server UI 3.5.7-SNAPSHOT               [5/19]
+[INFO]   from spring-boot-admin-server-ui/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ spring-boot-admin-server-ui ---
+[INFO] Deleting /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui/target
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (checkstyle-validation) @ spring-boot-admin-server-ui ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- enforcer:3.6.2:enforce (enforce-maven) @ spring-boot-admin-server-ui ---
+[INFO] 
+[INFO] --- spring-javaformat:0.0.47:validate (default) @ spring-boot-admin-server-ui ---
+[INFO] 
+[INFO] --- build-helper:3.6.1:regex-property (generate-automatic-module-name) @ spring-boot-admin-server-ui ---
+[INFO] 
+[INFO] --- frontend:1.15.4:install-node-and-npm (install-node-and-npm) @ spring-boot-admin-server-ui ---
+[INFO] Node v22.12.0 is already installed.
+[INFO] 
+[INFO] --- frontend:1.15.4:npm (npm-install) @ spring-boot-admin-server-ui ---
+[INFO] Running 'npm ci --prefer-offline --no-progress --no-audit --silent' in /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
+[INFO] 
+[INFO] --- frontend:1.15.4:npm (npm-build) @ spring-boot-admin-server-ui ---
+[INFO] Running 'npm run build' in /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
+[INFO] 
+[INFO] > build
+[INFO] > vite build --emptyOutDir --sourcemap
+[INFO] 
+[INFO] vite v7.3.0 building client environment for production...
+[INFO] <script src="sba-settings.js"> in "/index.html" can't be bundled without type="module" attribute
+[INFO] transforming...
+[INFO] ✓ 3160 modules transformed.
+[INFO] rendering chunks...
+[INFO] computing gzip size...
+[INFO] [vite-plugin-static-copy] Copied 2 items.
+[INFO] ../../../target/dist/login.html                          1.99 kB │ gzip:   1.02 kB
+[INFO] ../../../target/dist/index.html                          2.08 kB │ gzip:   0.97 kB
+[INFO] ../../../target/dist/assets/index-DMWFqugC.css           5.74 kB │ gzip:   0.90 kB
+[INFO] ../../../target/dist/assets/login-BMeRwJf6.css         594.85 kB │ gzip:  49.22 kB
+[INFO] ../../../target/dist/assets/sba-Bd0B4ogX.css           636.21 kB │ gzip:  57.12 kB
+[INFO] ../../../target/dist/assets/login-Tq6XD8lh.js            2.30 kB │ gzip:   1.16 kB │ map:     6.52 kB
+[INFO] ../../../target/dist/assets/eventsource-BM9dL3IR.js     12.49 kB │ gzip:   4.93 kB │ map:    55.52 kB
+[INFO] ../../../target/dist/assets/index-YshlXPiJ.js          491.54 kB │ gzip: 143.64 kB │ map: 2,481.48 kB
+[INFO] ../../../target/dist/assets/sba-aJeeHHpI.js          2,646.99 kB │ gzip: 731.76 kB │ map: 8,435.73 kB
+[INFO] 
+[INFO] (!) Some chunks are larger than 500 kB after minification. Consider:
+[INFO] - Using dynamic import() to code-split the application
+[INFO] - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+[INFO] - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[INFO] ✓ built in 13.71s
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ spring-boot-admin-server-ui ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- flatten:1.7.3:flatten (flatten) @ spring-boot-admin-server-ui ---
+[INFO] Generating flattened POM of project de.codecentric:spring-boot-admin-server-ui:jar:3.5.7-SNAPSHOT...
+[INFO] 
+[INFO] --- resources:3.4.0:copy-resources (copy-resources) @ spring-boot-admin-server-ui ---
+[INFO] Copying 20 resources from target/dist to target/classes/META-INF/spring-boot-admin-server-ui
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ spring-boot-admin-server-ui ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 19 source files with javac [debug parameters release 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ spring-boot-admin-server-ui ---
+[INFO] Copying 6 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ spring-boot-admin-server-ui ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 14 source files with javac [debug parameters release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ spring-boot-admin-server-ui ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.codecentric.boot.admin.server.ui.AdminUiServletApplicationTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 30.49 s -- in de.codecentric.boot.admin.server.ui.AdminUiServletApplicationTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.ReactiveAdminServerUiAutoConfigurationWebfluxBasePathTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.634 s -- in de.codecentric.boot.admin.server.ui.config.ReactiveAdminServerUiAutoConfigurationWebfluxBasePathTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest$ThemeTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest$ThemeTest$PaletteTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 s -- in de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest$ThemeTest$PaletteTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.122 s -- in de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest$ThemeTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest$CacheTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest$CacheTest
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.243 s -- in de.codecentric.boot.admin.server.ui.config.AdminServerUiPropertiesTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.ReactiveAdminServerUiAutoConfigurationAdminContextPathTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.207 s -- in de.codecentric.boot.admin.server.ui.config.ReactiveAdminServerUiAutoConfigurationAdminContextPathTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.AdminServerUiAutoConfigurationTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.AdminServerUiAutoConfigurationTest$ReactiveUiConfigurationTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.442 s -- in de.codecentric.boot.admin.server.ui.config.AdminServerUiAutoConfigurationTest$ReactiveUiConfigurationTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.AdminServerUiAutoConfigurationTest$ServletUiConfiguration
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.530 s -- in de.codecentric.boot.admin.server.ui.config.AdminServerUiAutoConfigurationTest$ServletUiConfiguration
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.976 s -- in de.codecentric.boot.admin.server.ui.config.AdminServerUiAutoConfigurationTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.CssColorUtilsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in de.codecentric.boot.admin.server.ui.config.CssColorUtilsTest
+[INFO] Running de.codecentric.boot.admin.server.ui.config.ReactiveAdminServerUiAutoConfigurationBothPathsTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.215 s -- in de.codecentric.boot.admin.server.ui.config.ReactiveAdminServerUiAutoConfigurationBothPathsTest
+[INFO] Running de.codecentric.boot.admin.server.ui.web.UiControllerTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s -- in de.codecentric.boot.admin.server.ui.web.UiControllerTest
+[INFO] Running de.codecentric.boot.admin.server.ui.web.HomepageForwardingMatcherTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in de.codecentric.boot.admin.server.ui.web.HomepageForwardingMatcherTest
+[INFO] Running de.codecentric.boot.admin.server.ui.extensions.UiRoutesScannerTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in de.codecentric.boot.admin.server.ui.extensions.UiRoutesScannerTest
+[INFO] Running de.codecentric.boot.admin.server.ui.extensions.UiExtensionsScannerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in de.codecentric.boot.admin.server.ui.extensions.UiExtensionsScannerTest
+[INFO] Running de.codecentric.boot.admin.server.ui.AdminUiReactiveApplicationTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.852 s -- in de.codecentric.boot.admin.server.ui.AdminUiReactiveApplicationTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 89, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- frontend:1.15.4:npm (npm-test) @ spring-boot-admin-server-ui ---
+[INFO] Running 'npm run test' in /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
+[INFO] 
+[INFO] > test
+[INFO] > vitest run --silent
+[INFO] 
+[INFO] 
+[INFO]  RUN  v4.0.16 /Users/appleseed/Documents/repo/spring-boot-admin-clone/spring-boot-admin-server-ui
+[INFO] 
+[INFO]  ✓ src/main/frontend/views/instances/jolokia/responseHandler.spec.ts (4 tests) 21ms
+[INFO]  ✓ src/main/frontend/utils/sanitizeHtml.spec.ts (20 tests) 21ms
+[INFO]  ✓ src/main/frontend/viewRegistry.spec.ts (6 tests) 15ms
+[INFO]  ✓ src/main/frontend/views/instances/loggers/service.spec.ts (4 tests) 42ms
+[INFO]  ✓ src/main/frontend/services/startup-actuator.spec.ts (9 tests) 869ms
+[INFO]  ✓ src/main/frontend/views/instances/sbomdependencytrees/sbomUtils.spec.ts (12 tests) 41ms
+[INFO]  ✓ src/main/frontend/views/instances/details/details-info.spec.ts (4 tests) 2123ms
+[INFO]      ✓ should render info table with keys and values  1391ms
+[INFO]  ✓ src/main/frontend/views/instances/jolokia/m-bean-attribute.spec.ts (9 tests) 3370ms
+[INFO]      ✓ renders input when value is primitive and not complex  1188ms
+[INFO]      ✓ enables editing mode on edit button click if descriptor.rw is true and value is not complex  394ms
+[INFO]      ✓ calls onSaveValue and disables editing mode on save  468ms
+[INFO]      ✓ displays error if onSaveValue throws  452ms
+[INFO]  ✓ src/main/frontend/store.spec.ts (4 tests) 1320ms
+[INFO]      ✓ removes an application  516ms
+[INFO]  ✓ src/main/frontend/views/instances/details/details-health.spec.ts (4 tests) 2688ms
+[INFO]      ✓ should display groups as part of health section  1405ms
+[INFO]      ✓ health groups are toggleable, when details are available  610ms
+[INFO]      ✓ should update health details when instance prop changes (watch)  473ms
+[INFO]  ✓ src/main/frontend/views/instances/details/details-datasource.spec.ts (4 tests) 2118ms
+[INFO]      ✓ renders panel title with datasource name  1261ms
+[INFO]      ✓ handles unlimited max (-1) and pushes chartData points  341ms
+[INFO]  ✓ src/main/frontend/views/instances/sbomdependencytrees/tree.spec.ts (5 tests) 2553ms
+[INFO]      ✓ renders correctly with given props  1159ms
+[INFO]      ✓ filters the tree by filter prop  362ms
+[INFO]      ✓ should hide svg if no dependencies found for filter  456ms
+[INFO]      ✓ should toggle svg visibility if dependencies found for filter  393ms
+[INFO]  ✓ src/main/frontend/views/instances/details/details-cache.spec.ts (6 tests) 2210ms
+[INFO]      ✓ should render cache name  1307ms
+[INFO]  ✓ src/main/frontend/views/applications/ApplicationListItemAction.spec.ts (6 tests) 4706ms
+[INFO]        ✓ on instance  1827ms
+[INFO]        ✓ on application  700ms
+[INFO]        ✓ on instance  445ms
+[INFO]        ✓ on application  770ms
+[INFO]        ✓ on application  574ms
+[INFO]        ✓ on instance  385ms
+[INFO]  ✓ src/main/frontend/views/applications/applications.spec.ts (7 tests) 3921ms
+[INFO]      ✓ when applications are loading, a hint should be shown  847ms
+[INFO]      ✓ when there are no applications, a corresponding text is shown  402ms
+[INFO]        ✓ name of applications are shown  453ms
+[INFO]        ✓ when the search does not match, a corresponding text is shown  596ms
+[INFO]        ✓ when the search matches, the application is shown  778ms
+[INFO]        ✓ clicking on the name opens list of instances  459ms
+[INFO]          ✓ should show applications ordered by status DOWN, RESTRICTED and UP  383ms
+[INFO]  ✓ src/main/frontend/views/instances/details/health-details.spec.ts (11 tests) 4912ms
+[INFO]        ✓ should display health components status  1330ms
+[INFO]        ✓ should display health components status  507ms
+[INFO]        ✓ should display health components status  350ms
+[INFO]        ✓ should display health components status  513ms
+[INFO]        ✓ should format diskSpace details correctly  816ms
+[INFO]        ✓ should format object details correctly  561ms
+[INFO]  ✓ src/main/frontend/components/sba-pagination-nav.spec.ts (3 tests) 3696ms
+[INFO]      ✓ should show a button when page count is 0  1549ms
+[INFO]      ✓ should show a button when page count is 1  505ms
+[INFO]      ✓ should show first and last page when page count is 12 including intermediate pages  1638ms
+[INFO]  ✓ src/main/frontend/views/journal/index.spec.ts (2 tests) 2506ms
+[INFO]      ✓ should update instance names when registration is updated  1733ms
+[INFO]      ✓ should handle both REGISTERED and REGISTRATION_UPDATED events  759ms
+[INFO]  ✓ src/main/frontend/views/instances/mappings/index.spec.ts (13 tests) 5413ms
+[INFO]      ✓ should render the header for a context when just context name is provided  1088ms
+[INFO]      ✓ should render handler name when dispatcherServlets are available  3438ms
+[INFO]      ✓ should render classname when servletFilters are available  750ms
+[INFO]  ✓ src/main/frontend/utils/rxjs.spec.ts (5 tests) 63ms
+[INFO]  ✓ src/main/frontend/views/instances/details/details-threads.spec.ts (2 tests) 517ms
+[INFO]      ✓ pushes chartData points and exposes them via stub  421ms
+[INFO]  ✓ src/main/frontend/views/applications/InstancesList.spec.ts (6 tests) 1366ms
+[INFO]        ✓ should show service url when hide-url is set to false  791ms
+[INFO]  ✓ src/main/frontend/utils/collections.spec.ts (9 tests) 9ms
+[INFO]  ✓ src/main/frontend/views/external/index.spec.ts (5 tests) 28ms
+[INFO] Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+[INFO] Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+[INFO] Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+[INFO]  ✓ src/main/frontend/views/instances/mappings/DispatcherMappings.spec.ts (4 tests) 883ms
+[INFO]        ✓ should render endpoint path  617ms
+[INFO] Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+[INFO]  ✓ src/main/frontend/utils/autolink.spec.ts (5 tests) 34ms
+[INFO] Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+[INFO] Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+[INFO] Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+[INFO]  ✓ src/main/frontend/views/instances/details/details-memory.spec.ts (9 tests) 690ms
+[INFO]        ✓ should render memory used  307ms
+[INFO]  ✓ src/main/frontend/views/wallboard/wallboard.spec.ts (4 tests) 1272ms
+[INFO]      ✓ shows application  377ms
+[INFO]      ✓ does not show duplicated entries in status filter  540ms
+[INFO]  ✓ src/main/frontend/views/applications/ApplicationStatusHero.spec.ts (9 tests) 1318ms
+[INFO]      ✓ `'all up'` is shown when `'UP'` and `'UP'`  453ms
+[INFO]      ✓ `'all down'` is shown when `'DOWN'` and `'OFFLINE'`  388ms
+[INFO]  ✓ src/main/frontend/views/instances/env/refresh.spec.ts (2 tests) 1235ms
+[INFO]      ✓ shows the changed configurations for the current instance  662ms
+[INFO]      ✓ shows the changed configurations for all instances  569ms
+[INFO]  ✓ src/main/frontend/views/instances/dependencies/index.spec.ts (16 tests) 11018ms
+[INFO]        ✓ both sbom ids  1936ms
+[INFO]        ✓ table shows correct information  538ms
+[INFO]        ✓ for dependency name  1280ms
+[INFO]        ✓ for dependency group  970ms
+[INFO]        ✓ for dependency version  465ms
+[INFO]        ✓ for dependency license  573ms
+[INFO]        ✓ for dependency publisher  496ms
+[INFO]        ✓ by 'group' ASC  668ms
+[INFO]        ✓ by 'name' ASC  573ms
+[INFO]        ✓ by 'version' ASC  490ms
+[INFO]        ✓ by 'publisher' ASC  403ms
+[INFO]        ✓ by 'group' DESC  364ms
+[INFO]        ✓ by 'name' DESC  477ms
+[INFO]        ✓ by 'version' DESC  871ms
+[INFO]        ✓ by 'publisher' DESC  690ms
+[INFO]  ✓ src/main/frontend/components/sba-status.spec.ts (7 tests) 727ms
+[INFO]      ✓ should match the snapshot with status UP with Timestamp  482ms
+[INFO]  ✓ src/main/frontend/utils/useRouterState.spec.ts (4 tests) 37ms
+[INFO]  ✓ src/main/frontend/services/application.spec.ts (7 tests) 7ms
+[INFO]  ✓ src/main/frontend/utils/axios.spec.ts (3 tests) 10ms
+[INFO]  ✓ src/main/frontend/components/sba-formatted-obj.spec.ts (6 tests) 361ms
+[INFO]  ✓ src/main/frontend/views/instances/scheduledtasks/scheduled-task-executions.spec.ts (4 tests) 636ms
+[INFO]      ✓ renders nextExecution time  379ms
+[INFO]  ✓ src/main/frontend/views/instances/jolokia/index.spec.ts (5 tests) 2435ms
+[INFO]      ✓ DefaultDomain is selected as default  991ms
+[INFO]        ✓ allows to edit writeable attributes  495ms
+[INFO]        ✓ allows to open tab to display operations  404ms
+[INFO]  ✓ src/main/frontend/shell/sba-nav-language-selector.spec.ts (9 tests) 1595ms
+[INFO]      ✓ should print the locale with the country for selected language/locale  330ms
+[INFO]      ✓ should print locale with the country for available language in menu  361ms
+[INFO]      ✓ should show ''简体中文'' for given ''zh-CN''  400ms
+[INFO]  ✓ src/main/frontend/views/instances/auditevents/index.spec.ts (4 tests) 1363ms
+[INFO]      ✓ fetches data when filter for Type is changed  545ms
+[INFO]  ✓ src/main/frontend/views/instances/jolokia/m-bean-operation.spec.ts (2 tests) 1391ms
+[INFO]      ✓ should open confirmation modal if operation contains no arguments  1211ms
+[INFO]  ✓ src/main/frontend/views/instances/conditions/conditions-list-details.spec.ts (8 tests) 844ms
+[INFO]      ✓ should display condition  322ms
+[INFO]  ✓ src/main/frontend/shell/navbar.spec.ts (5 tests) 1501ms
+[INFO]      ✓ User menu is visible, when a user is logged in  1278ms
+[INFO]  ✓ src/main/frontend/components/sba-toggle-scope-button.spec.ts (2 tests) 1322ms
+[INFO]      ✓ should emit changed scope when clicked  1079ms
+[INFO]  ✓ src/main/frontend/views/instances/env/busrefresh.spec.ts (2 tests) 945ms
+[INFO]      ✓ should trigger busrefresh on confirm  850ms
+[INFO]  ✓ src/main/frontend/utils/shortenClassname.spec.ts (3 tests) 6ms
+[INFO]  ✓ src/main/frontend/utils/transformToJSON.spec.ts (4 tests) 9ms
+[INFO]  ✓ src/main/frontend/utils/iso8601-duration.spec.ts (4 tests) 13ms
+[INFO]  ✓ src/main/frontend/components/sba-time-ago.spec.ts (3 tests) 210ms
+[INFO]  ✓ src/main/frontend/utils/sortObject.spec.ts (5 tests) 12ms
+[INFO]  ✓ src/main/frontend/views/instances/details/index.spec.ts (2 tests) 690ms
+[INFO]        ✓ should hide loading spinner, when network call fails  599ms
+[INFO]  ✓ src/main/frontend/components/sba-confirm-button.spec.ts (2 tests) 427ms
+[INFO]      ✓ should not emit when clicked once  329ms
+[INFO]  ✓ src/main/frontend/views/instances/jolokia/utils.spec.ts (7 tests) 8ms
+[INFO]  ✓ src/main/frontend/components/sba-action-button-scoped.spec.tsx (1 test) 822ms
+[INFO]      ✓ should cal actionFn when confirmed  809ms
+[INFO]  ✓ src/main/frontend/views/instances/loggers/loggers-list.spec.ts (1 test) 100ms
+[INFO]  ✓ src/main/frontend/views/wallboard/utils.spec.ts (2 tests) 5ms
+[INFO]  ✓ src/main/frontend/components/sba-status-badge.spec.ts (2 tests) 25ms
+[INFO]  ✓ src/main/frontend/services/instance.spec.ts (5 tests) 8ms
+[INFO]  ✓ src/main/frontend/composables/useClassnameShortener.spec.ts (4 tests) 5ms
+[INFO]  ✓ src/main/frontend/utils/uri.spec.ts (1 test) 4ms
+[INFO]  ✓ src/main/frontend/components/sba-modal.spec.ts (1 test) 491ms
+[INFO]      ✓ modal is closed when close button is clicked  484ms
+[INFO]  ✓ src/main/frontend/views/instances/quartz/trigger-row.spec.ts (2 tests) 269ms
+[INFO] ⎯⎯⎯⎯⎯⎯ Unhandled Errors ⎯⎯⎯⎯⎯⎯
+[INFO] 
+[INFO] Vitest caught 1 unhandled error during the test run.
+[INFO] This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.
+[INFO] 
+[INFO] ⎯⎯⎯⎯ Unhandled Rejection ⎯⎯⎯⎯⎯
+[INFO] TestingLibraryElementError: Unable to find an element with the text: applications.loading_applications. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+[INFO] 
+[INFO] Ignored nodes: comments, script, style
+[INFO] <body />
+[INFO] 
+[INFO] Ignored nodes: comments, script, style
+[INFO] <body />
+[INFO]  ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+[INFO]  ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+[INFO]  ❯ src/main/frontend/views/wallboard/wallboard.spec.ts:37:12
+[INFO]      35| 
+[INFO]      36|   it('shows message when applications list is loaded', async () => {
+[INFO]      37|     screen.findByText('applications.loading_applications');
+[INFO]        |            ^
+[INFO]      38|   });
+[INFO]      39| 
+[INFO]  ❯ node_modules/@vitest/runner/dist/index.js:145:11
+[INFO]  ❯ node_modules/@vitest/runner/dist/index.js:915:26
+[INFO]  ❯ node_modules/@vitest/runner/dist/index.js:1243:20
+[INFO]  ❯ runWithTimeout node_modules/@vitest/runner/dist/index.js:1209:10
+[INFO]  ❯ node_modules/@vitest/runner/dist/index.js:1653:37
+[INFO]  ❯ Traces.$ node_modules/vitest/dist/chunks/traces.U4xDYhzZ.js:115:27
+[INFO] 
+[INFO] This error originated in "src/main/frontend/views/wallboard/wallboard.spec.ts" test file. It doesn't mean the error was thrown inside the file itself, but while it was running.
+[INFO] ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+[INFO] 
+[INFO] 
+[INFO]  Test Files  62 passed (62)
+[INFO]       Tests  326 passed (326)
+[INFO]      Errors  1 error
+[INFO]    Start at  22:38:58
+[INFO]    Duration  35.58s (transform 30.10s, setup 126.69s, import 125.02s, tests 77.26s, environment 148.06s)
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Spring Boot Admin 3.5.7-SNAPSHOT:
+[INFO] 
+[INFO] Spring Boot Admin .................................. SUCCESS [  1.184 s]
+[INFO] Spring Boot Admin Dependencies ..................... SUCCESS [  0.048 s]
+[INFO] Spring Boot Admin Build ............................ SUCCESS [  0.090 s]
+[INFO] Spring Boot Admin Server ........................... SUCCESS [02:59 min]
+[INFO] Spring Boot Admin Server UI ........................ FAILURE [01:52 min]
+[INFO] Spring Boot Admin Client ........................... SKIPPED
+[INFO] Spring Boot Admin Docs ............................. SKIPPED
+[INFO] Spring Boot Admin Server Cloud ..................... SKIPPED
+[INFO] Spring Boot Admin Server Starter ................... SKIPPED
+[INFO] Spring Boot Admin Client Starter ................... SKIPPED
+[INFO] Spring Boot Admin Samples .......................... SKIPPED
+[INFO] Spring Boot Admin Server custom UI ................. SKIPPED
+[INFO] Spring Boot Admin Sample Servlet ................... SKIPPED
+[INFO] Spring Boot Admin Sample Reactive .................. SKIPPED
+[INFO] Spring Boot Admin Sample War ....................... SKIPPED
+[INFO] Spring Boot Admin Sample Hazelcast ................. SKIPPED
+[INFO] Spring Boot Admin Sample Eureka .................... SKIPPED
+[INFO] Spring Boot Admin Sample Consul .................... SKIPPED
+[INFO] Spring Boot Admin Sample Zookeeper ................. SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  04:53 min
+[INFO] Finished at: 2026-01-26T22:39:33-08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal com.github.eirslett:frontend-maven-plugin:1.15.4:npm (npm-test) on project spring-boot-admin-server-ui: Failed to run task: 'npm run test' failed. org.apache.commons.exec.ExecuteException: Process exited with an error: 1 (Exit value: 1) -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :spring-boot-admin-server-ui

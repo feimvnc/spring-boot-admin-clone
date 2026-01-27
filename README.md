@@ -22,6 +22,11 @@ In the Spring Boot Admin Server App, the Spring Boot Admin's version matches the
 Nevertheless, it is possible to monitor any version of a Spring Boot service independently of the underlying Spring Boot version in the service.
 Hence, it is possible to run Spring Boot Admin Server version 2.6 and monitor a service that is running on Spring Boot 2.3 using Spring Boot Admin Client version 2.3.
 
+## Requirements
+
+- Java 21 or later
+- Maven 3.9 or later
+
 ## Getting Started
 
 [A quick guide](https://docs.spring-boot-admin.com/current) to get started can be found in our docs.
