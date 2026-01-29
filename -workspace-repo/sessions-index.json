@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "5cb04f77-44c7-49ab-91e4-9550464eaf6d",
+      "fullPath": "/root/.claude/projects/-workspace-repo/5cb04f77-44c7-49ab-91e4-9550464eaf6d.jsonl",
+      "fileMtime": 1769704089945,
+      "firstPrompt": "what model",
+      "messageCount": 2,
+      "created": "2026-01-29T16:28:05.695Z",
+      "modified": "2026-01-29T16:28:09.932Z",
+      "gitBranch": "feature/claude-ai-update_20260129162759",
+      "projectPath": "/workspace/repo",
+      "isSidechain": false
+    }
+  ],
+  "originalPath": "/workspace/repo"
+}
