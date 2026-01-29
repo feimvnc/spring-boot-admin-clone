@@ -16,7 +16,7 @@ describe('DetailsInfo', () => {
       http.get('/instances/:instanceId/actuator/info', () => {
         return HttpResponse.json({
           app: { version: '1.0.0', name: 'TestApp' },
-          java: { version: '17' },
+          java: { version: '21' },
         });
       }),
     );
@@ -52,7 +52,7 @@ describe('DetailsInfo', () => {
     expect(
       await screen.findByText(/version: 1.0.0[\s\S]*name: TestApp/),
     ).toBeVisible();
-    expect(await screen.findByText(/version: '17'/)).toBeVisible();
+    expect(await screen.findByText(/version: '21'/)).toBeVisible();
   });
 
   it('should show no info message if info is empty', async () => {
