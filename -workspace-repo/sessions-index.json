@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sessionId": "30c53184-ea18-40d7-a33a-69357779d225",
+      "fullPath": "/root/.claude/projects/-workspace-repo/30c53184-ea18-40d7-a33a-69357779d225.jsonl",
+      "fileMtime": 1769704368771,
+      "firstPrompt": "upgrade project from java 17 yo java 21",
+      "messageCount": 7,
+      "created": "2026-01-29T16:32:19.965Z",
+      "modified": "2026-01-29T16:32:48.758Z",
+      "gitBranch": "feature/claude-ai-update_20260129163213",
+      "projectPath": "/workspace/repo",
+      "isSidechain": false
+    }
+  ],
+  "originalPath": "/workspace/repo"
+}
